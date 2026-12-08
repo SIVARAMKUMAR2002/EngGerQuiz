@@ -1,326 +1,95 @@
-<!doctype html>
-<html lang="en"><head><meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Deutsch Quiz</title>
-<style>
-:root{--bg:#fff;--fg:#1d1d1f;--mut:#6b6b70;--card:#f1f1f5;--ac:#2f5bea;--ok:#1a8a4a;--bad:#c93b3b;color-scheme:light dark}
-@media(prefers-color-scheme:dark){:root{--bg:#16171a;--fg:#ececef;--mut:#9a9aa2;--card:#23252a;--ac:#6f8cff;--ok:#4cc27f;--bad:#ef6b6b}}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:16px system-ui,sans-serif}
-main{max-width:900px;margin:0 auto;padding:20px}
-h1{font-size:24px}h2{font-size:14px;text-transform:uppercase;letter-spacing:.06em;color:var(--mut);margin:24px 0 8px}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:10px}
-button,select,input{font:inherit;color:inherit}
-button{background:var(--card);border:1px solid transparent;border-radius:10px;padding:12px;cursor:pointer;text-align:left}
-button:hover{border-color:var(--ac)}button.p{background:var(--ac);color:#fff;text-align:center}
-button small{display:block;color:var(--mut)}
-input,select{background:var(--card);border:1px solid var(--mut);border-radius:8px;padding:8px;width:100%}
-.row{display:flex;gap:10px;flex-wrap:wrap;align-items:end;margin:12px 0}.row>*{flex:1;min-width:130px}
-.cell{background:var(--card);border-radius:8px;padding:8px 10px;min-height:56px}
-.cell small{color:var(--mut)}.cell b{display:block;min-height:1.3em}.cell.ok b{color:var(--ok)}.cell.miss b{color:var(--bad)}
-#bar{position:sticky;top:0;background:var(--bg);padding:10px 0;display:flex;gap:12px;align-items:center;z-index:2}
-#bar input{flex:1;font-size:18px}#t{font-variant-numeric:tabular-nums;font-size:20px;min-width:70px}
-.hide{display:none}#msg{color:var(--mut);margin:8px 0}
-.note{color:var(--mut);font-size:14px;margin:0 0 8px}
-#az{display:flex;gap:4px;overflow-x:auto;padding:6px 0}#az button{padding:6px 10px;text-align:center;flex:none}#az .on{background:var(--ac);color:#fff}
-.wl{columns:2 260px}.wl label{display:flex;gap:8px;align-items:baseline;padding:4px 0;cursor:pointer;break-inside:avoid}.wl input{width:auto}.wl small{color:var(--mut)}
-#bar{flex-wrap:wrap}#bar button{padding:8px 12px;text-align:center}
-.seg{display:flex;border:1px solid var(--mut);border-radius:10px;overflow:hidden}.seg button{flex:1;border-radius:0;text-align:center}.seg .on{background:var(--ok);color:#fff}
-.lab{display:block;font-size:14px;color:var(--mut);margin-bottom:4px}
-.prop{display:flex;gap:8px;align-items:center;margin:6px 0;flex-wrap:wrap}.prop input[type=text]{width:220px}.prop input[type=checkbox]{width:auto}
-#mv{display:flex;gap:6px;margin:6px 0;flex-wrap:wrap}#mv button{text-align:center}#mv .on{background:var(--ac);color:#fff}
-</style></head><body><main>
-<section id="home">
-<h1>🇩🇪 Deutsch Quiz</h1>
-<div class="row">
- <label>Direction<select id="dir"><option value="de">German → English (clue German)</option><option value="en">English → German (clue English)</option><option value="mix">Mixed</option></select></label>
- <label>Minutes<input id="min" type="number" value="10" min="1" max="60"></label>
- <div><span class="lab">Quiz mode</span><div class="seg" id="mode"><button data-m="normal">NORMAL</button><button data-m="mastery">MASTERY</button></div></div>
-</div>
-<h2>By word type</h2><div class="grid" id="types"></div>
-<h2>By topic</h2><div class="grid" id="topics"></div>
-<div class="grid" style="margin-top:10px"><button id="tpB">🗂️ Add a topic</button><button id="tfB">📄 Add words file to a topic</button></div>
-<div id="tp" class="hide"><div class="row"><label>Topic name<input id="tpn" placeholder="e.g. Travel"></label><label>Words file (optional)<input id="tpf" type="file" accept=".txt,.csv"></label><button class="p" id="tpg">Create topic</button></div></div>
-<div id="tf" class="hide"><div class="row"><label>Topic<select id="tfs"></select></label><label>Words file<input id="tff" type="file" accept=".txt,.csv"></label><button class="p" id="tfg">Add words</button></div></div>
-<h2>Mastered</h2>
-<p class="note">Words marked as mastered are left out of quizzes.</p>
-<div class="grid"><button id="msB">✅ Open mastered list</button><button id="msS">☁️ Save mastered to GitHub</button><button id="msL">⬇️ Load mastered from GitHub</button></div>
-<div id="ms" class="hide"><div id="mv"></div><div id="az"></div><div id="msl"></div></div>
-<h2>Tools</h2>
-<div class="grid"><button id="addB">➕ Add a word</button><button id="setB">⚙️ GitHub sync settings</button><button id="orgB">🧹 Organize</button></div>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>SatzFix — German Sentence Trainer</title>
+  <meta name="theme-color" content="#2f5bea" />
+  <link rel="manifest" href="manifest.json" />
+  <link rel="icon" href="icons/icon-192.png" />
+  <link rel="apple-touch-icon" href="icons/icon-192.png" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+<main>
+  <!-- HOME: only the essentials -->
+  <section id="screen-home" class="screen active">
+    <h1>🇩🇪 Satz<span class="ac">Fix</span></h1>
+    <p class="note">Fix the sentence. Master German.</p>
+    <div class="grid3">
+      <div class="cell"><small>Attempts</small><b id="stat-attempts">0</b></div>
+      <div class="cell"><small>Accuracy</small><b id="stat-accuracy">0%</b></div>
+      <div class="cell"><small>Sessions</small><b id="stat-sessions">0</b></div>
+    </div>
+    <button id="btn-start" class="p big">▶ Start Session</button>
+    <div class="grid">
+      <button data-go="modes">📚 Modes<small id="home-modes"></small></button>
+      <button data-go="progress">📊 Progress<small>Mastery per skill</small></button>
+      <button data-go="settings">⚙️ Settings<small>GitHub sync · reset</small></button>
+    </div>
+  </section>
 
-<div id="add" class="hide"><h2>Add a word</h2>
- <div class="row"><label>German or English word<input id="w" placeholder="arbeiten  or  to work"></label>
- <label>Word type (optional)<select id="lt"></select></label><label>Topic (optional)<select id="lp"></select></label>
- <button class="p" id="go">Look up</button></div>
- <div id="prev" class="hide"><div class="row">
- <label>German<input id="pde"></label><label>English<input id="pen"></label>
- <label>Type<select id="pt"></select></label><label>Topic<select id="pp"></select></label><button class="p" id="save">Save</button></div></div>
-</div>
-<div id="set" class="hide"><h2>GitHub sync</h2>
- <p id="msg0" style="color:var(--mut)">Create a fine-grained token with “Contents: read &amp; write” on your repo only. It stays in this browser.</p>
- <div class="row"><label>Owner<input id="go1"></label><label>Repo<input id="go2"></label><label>Branch<input id="go3" value="main"></label></div>
- <div class="row"><label>Token<input id="go4" type="password"></label><button class="p" id="sset">Save settings</button></div></div>
-<div id="org" class="hide"><h2>Suggested new topics</h2><p class="note">Edit a name, untick any you don't want, then create.</p><div id="orgl"></div><p><button class="p" id="orgG">Create selected topics</button></p></div>
-<div id="msg"></div>
-</section>
+  <!-- MODES -->
+  <section id="screen-modes" class="screen">
+    <div class="bar"><button class="back" data-go="home">← Back</button><h2>Modes</h2></div>
+    <div id="mode-grid" class="list"></div>
+  </section>
 
-<section id="quiz" class="hide">
- <div id="bar"><span id="t"></span><input id="ans" placeholder="Type an answer…" autocomplete="off" autocapitalize="off" spellcheck="false"><span id="sc"></span><button id="end">Give up</button><button id="retry">🔄 Retry</button><button id="back">← Back</button></div>
- <h1 id="qt"></h1><div class="grid" id="cells"></div>
+  <!-- PROGRESS -->
+  <section id="screen-progress" class="screen">
+    <div class="bar"><button class="back" data-go="home">← Back</button><h2>Progress</h2></div>
+    <div id="skill-list"></div>
+  </section>
 
-</section>
+  <!-- SETTINGS -->
+  <section id="screen-settings" class="screen">
+    <div class="bar"><button class="back" data-go="home">← Back</button><h2>Settings</h2></div>
+    <h3>GitHub sync</h3>
+    <p class="note">Optional. Saves your progress to <code>progress.json</code> in your repo so it survives a new phone or cleared browser. Create a fine-grained token with “Contents: read &amp; write” on your repo only. It stays in this browser.</p>
+    <div class="row"><label>Owner<input id="go1" autocapitalize="off" /></label><label>Repo<input id="go2" autocapitalize="off" /></label><label>Branch<input id="go3" value="main" autocapitalize="off" /></label></div>
+    <div class="row"><label>Token<input id="go4" type="password" /></label></div>
+    <div class="grid">
+      <button id="gh-save-cfg" class="p">Save settings</button>
+      <button id="gh-push">☁️ Save progress to GitHub</button>
+      <button id="gh-pull">⬇️ Load progress from GitHub</button>
+    </div>
+    <h3>Danger zone</h3>
+    <button id="btn-reset" class="danger">Reset all progress</button>
+    <p id="set-msg" class="note"></p>
+  </section>
+
+  <!-- PRACTICE -->
+  <section id="screen-practice" class="screen">
+    <div class="bar"><button id="btn-quit" class="back">✕ End</button><span id="p-progress" class="note"></span><span id="p-stars" class="stars"></span></div>
+    <div class="note"><span id="p-mode"></span> · Focus: <b id="p-skill"></b></div>
+    <h1 class="prompt">Correct this sentence:</h1>
+    <input id="answer" class="sentence-input" type="text" autocomplete="off" autocapitalize="off" spellcheck="false" />
+    <div id="hint-box" class="hint-box hide"></div>
+    <div id="feedback" class="feedback"></div>
+    <div class="grid">
+      <button id="btn-hint">💡 Hint</button>
+      <button id="btn-check" class="p">Check ✓</button>
+      <button id="btn-next" class="p hide"></button>
+    </div>
+  </section>
+
+  <!-- SUMMARY -->
+  <section id="screen-summary" class="screen">
+    <h1 id="s-title" class="center"></h1>
+    <div class="big-acc center"><span id="s-acc"></span> <small>session accuracy</small></div>
+    <div id="s-unlocks"></div>
+    <h3>Skill breakdown</h3>
+    <div id="s-skills"></div>
+    <div class="grid">
+      <button id="btn-home">🏠 Home</button>
+      <button id="btn-again" class="p">↻ Practice again</button>
+    </div>
+  </section>
 </main>
-<script>
-const $=id=>document.getElementById(id), LS=localStorage;
-let data, cur, timer;
-const cfg=()=>JSON.parse(LS.cfg||'{}');
-const norm=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/ß/g,'ss')
-  .replace(/^(to|the|a|an|der|die|das|ein|eine)\s+/,'').replace(/[^a-z0-9 ]/g,'').trim();
-const alts=s=>s.split(/[\/;,]/).map(norm).filter(Boolean);
-const lists=()=>({...data.types,...data.topics});
-const msg=t=>$('msg').textContent=t||'';
-
-const TYPES={verbs:'Verbs',nouns:'Nouns',adjectives:'Adjectives',adverbs:'Adverbs',misc:'Miscellaneous'};
-const ADV=new Set(['nur','auch','sehr','immer','oft','heute','schon','vielleicht']);
-const TOPIC_OF={arbeiten:'daily','die Arbeit':'daily','das Haus':'daily','die Familie':'daily','das Wasser':'daily','der Tag':'daily','die Nacht':'daily','das Kind':'daily','die Stadt':'daily','das Leben':'daily','der Freund':'daily','die Frau':'daily','der Mann':'daily','die Frage':'education'};
-function guessType(de,en){
-  if(/^to\s/i.test(en)||/^[a-zäöüß]+en$/.test(de))return 'verbs';
-  if(/^(der|die|das)\s|^[A-ZÄÖÜ]/.test(de))return 'nouns';
-  return ADV.has(de)?'adverbs':'adjectives';}
-/* old format (types/topics lists) -> new format: one word list, every word has a type AND a topic */
-function migrate(d){
-  if(d.version===2){d.topics.misc=d.topics.misc||'Miscellaneous';return d;}
-  const n={version:2,topics:{},words:[]};
-  for(const k in d.topics)n.topics[k]=d.topics[k].title;
-  n.topics.misc='Miscellaneous';
-  const add=(de,en,type,topic)=>{const e=n.words.find(w=>w.de===de&&norm(w.en)===norm(en));
-    if(e){if(e.topic==='misc')e.topic=topic;return;}n.words.push({de,en,type,topic});};
-  for(const k in d.types)d.types[k].words.forEach(w=>add(w.de,w.en,k==='adjadv'?guessType(w.de,w.en):k,TOPIC_OF[w.de]||'misc'));
-  for(const k in d.topics)d.topics[k].words.forEach(w=>add(w.de,w.en,guessType(w.de,w.en),k));
-  return n;}
-async function load(){
-  const raw=await (await fetch('words.json?t='+Date.now())).json(), was=raw.version===2;
-  data=migrate(raw);
-  JSON.parse(LS.pending||'[]').forEach(o=>applyOp(data,o));
-  render();
-  const c=cfg();
-  if(!was&&c.t&&c.o&&c.r){try{await gh(c,JSON.parse(LS.pending||'[]'));LS.pending='[]';msg('Word lists upgraded and saved to GitHub ✓');}catch(e){msg('Upgrade not saved to GitHub yet: '+e.message);}}
-}
-function mk(box,title,key,field){
-  const all=data.words.filter(w=>w[field]===key),m=all.filter(w=>MS.has(mkey(w))).length,b=document.createElement('button');
-  b.innerHTML=`${title}<small>${all.length} words`+(m?` · ${m} mastered`:'')+'</small>';b.onclick=()=>start(title,all);box.append(b);}
-function render(){
-  $('types').innerHTML='';$('topics').innerHTML='';
-  for(const k in TYPES)mk($('types'),TYPES[k],k,'type');
-  for(const k in data.topics)mk($('topics'),data.topics[k],k,'topic');
-  const T=Object.entries(TYPES).map(([k,v])=>`<option value="${k}">${v}</option>`).join('');
-  const P=Object.entries(data.topics).map(([k,v])=>`<option value="${k}">${v}</option>`).join('');
-  const A='<option value="">Auto-detect</option>';
-  $('lt').innerHTML=A+T;$('lp').innerHTML=A+P;$('pt').innerHTML=T;$('pp').innerHTML=P;$('tfs').innerHTML=P;
-}
-const shuffle=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]];}return a;};
-/* ---------- quiz ---------- */
-function start(title,ws){
-  const pool=MODE==='mastery'?ws.filter(w=>!MS.has(mkey(w))):ws;
-  if(!pool.length)return msg(ws.length?'All words in this list are mastered 🎉 – switch to NORMAL to practice them anyway.':'No words here yet.');
-  msg('');const d=$('dir').value;
-  cur={items:shuffle(pool).map(w=>({w,clue:d==='mix'?(Math.random()<.5?'de':'en'):d,done:false})),left:+$('min').value*60,found:0,title,ws};
-  $('home').classList.add('hide');$('quiz').classList.remove('hide');
-  $('qt').textContent=title; $('ans').value=''; $('ans').disabled=false; $('end').disabled=false;
-  $('cells').innerHTML='';
-  cur.items.forEach(it=>{const c=document.createElement('div');c.className='cell';
-    c.innerHTML=`<small>${it.clue==='de'?it.w.de:it.w.en}</small><b></b>`;it.el=c;$('cells').append(c);});
-  tick();clearInterval(timer);timer=setInterval(()=>{cur.left--;tick();if(cur.left<=0)finish();},1000);
-  $('ans').focus();
-}
-function tick(){const m=Math.floor(cur.left/60),s=cur.left%60;$('t').textContent=m+':'+String(s).padStart(2,'0');
-  $('sc').textContent=cur.found+'/'+cur.items.length;}
-$('ans').oninput=e=>{
-  const v=norm(e.target.value); if(!v)return;
-  const it=cur.items.find(i=>!i.done&&alts(i.clue==='de'?i.w.en:i.w.de).includes(v));
-  if(!it)return;
-  it.done=true;cur.found++;it.el.classList.add('ok');it.el.querySelector('b').textContent=it.clue==='de'?it.w.en:it.w.de;
-  e.target.value='';tick();if(cur.found===cur.items.length)finish();
-};
-function finish(){clearInterval(timer);$('ans').disabled=true;$('end').disabled=true;
-  cur.items.forEach(i=>{if(!i.done){i.el.classList.add('miss');i.el.querySelector('b').textContent=i.clue==='de'?i.w.en:i.w.de;}});}
-$('end').onclick=finish;
-$('back').onclick=()=>{clearInterval(timer);$('quiz').classList.add('hide');$('home').classList.remove('hide');render();};
-/* ---------- add word / topics ---------- */
-const tg=id=>$(id).classList.toggle('hide');
-$('addB').onclick=()=>tg('add');$('tpB').onclick=()=>tg('tp');$('tfB').onclick=()=>tg('tf');
-$('setB').onclick=()=>{const c=cfg();$('go1').value=c.o||'';$('go2').value=c.r||'';$('go3').value=c.b||'main';$('go4').value=c.t||'';tg('set');};
-$('sset').onclick=()=>{LS.cfg=JSON.stringify({o:$('go1').value.trim(),r:$('go2').value.trim(),b:$('go3').value.trim()||'main',t:$('go4').value.trim()});msg('Settings saved.');$('set').classList.add('hide');};
-const tr=(q,a,b)=>fetch(`https://api.mymemory.translated.net/get?q=${encodeURIComponent(q)}&langpair=${a}|${b}`).then(r=>r.json()).then(j=>(j.responseData.translatedText||'').trim());
-async function pos(en){try{const j=await (await fetch('https://api.dictionaryapi.dev/api/v2/entries/en/'+encodeURIComponent(en))).json();
-  return {verb:'verbs',noun:'nouns',adjective:'adjectives',adverb:'adverbs'}[j[0].meanings[0].partOfSpeech]||null;}catch{return null}}
-async function typeOf(de,en){
-  if(/^to\s+/i.test(en)||/^[a-zäöüß]+en$/.test(de))return 'verbs';
-  if(/^(der|die|das)\s|^[A-ZÄÖÜ]/.test(de))return 'nouns';
-  return (await pos(en))||guessType(de,en);}
-async function resolve(raw){
-  let de,en;
-  if(/^to\s+/i.test(raw)){en=raw;de=await tr(raw,'en','de');}
-  else{const r=await tr(raw,'de','en');
-    if(norm(r)!==norm(raw)){de=raw;en=r;}else{de=await tr(raw,'en','de');en=raw;}}
-  const type=await typeOf(de,en);
-  if(type==='verbs'&&!/^to\s+/i.test(en))en='to '+en;
-  return {de,en,type};
-}
-/* best-guess topic: is the English word among words related to the topic name? (free Datamuse API) */
-const HINT={};
-async function hint(t){if(!HINT[t]){try{HINT[t]=new Set((await (await fetch('https://api.datamuse.com/words?max=1000&ml='+encodeURIComponent(t))).json()).map(x=>x.word));}catch{HINT[t]=new Set();}}return HINT[t];}
-async function guessTopic(en){
-  const w=en.replace(/^to\s+/i,'').toLowerCase();
-  for(const k in data.topics){if(k==='misc')continue;if((await hint(data.topics[k])).has(w))return k;}
-  return 'misc';}
-/* data changes are "ops": {op:'topic',key,title} or {op:'word',de,en,type,topic} */
-function applyOp(d,o){
-  if(o.op==='topic'){d.topics[o.key]=d.topics[o.key]||o.title;return;}
-  if(o.op==='retype'){const w=d.words.find(x=>x.de===o.de&&norm(x.en)===norm(o.en));if(w&&TYPES[o.type])w.type=o.type;return;}
-  if(o.op==='move'){const w=d.words.find(x=>x.de===o.de&&norm(x.en)===norm(o.en));if(w&&d.topics[o.topic])w.topic=o.topic;return;}
-  if(o.list)o={de:o.de,en:o.en,type:TYPES[o.list]?o.list:guessType(o.de,o.en),topic:d.topics[o.list]?o.list:'misc'};
-  if(!d.topics[o.topic])o.topic='misc';
-  if(!d.words.some(w=>w.de===o.de&&norm(w.en)===norm(o.en)))d.words.push({de:o.de,en:o.en,type:o.type,topic:o.topic});
-}
-function addOp(o){applyOp(data,o);const p=JSON.parse(LS.pending||'[]');p.push(o);LS.pending=JSON.stringify(p);}
-async function gh(c,pend){
-  const url=`https://api.github.com/repos/${c.o}/${c.r}/contents/words.json`,H={Authorization:'Bearer '+c.t,Accept:'application/vnd.github+json'};
-  const cur=await (await fetch(url+'?ref='+c.b,{headers:H})).json();if(!cur.sha)throw new Error(cur.message||'no file');
-  const remote=migrate(JSON.parse(decodeURIComponent(escape(atob(cur.content.replace(/\n/g,''))))));
-  pend.forEach(o=>applyOp(remote,o));
-  const r=await fetch(url,{method:'PUT',headers:H,body:JSON.stringify({message:'Update words ('+pend.length+' changes)',content:btoa(unescape(encodeURIComponent(JSON.stringify(remote,null,1)))),sha:cur.sha,branch:c.b})});
-  if(!r.ok)throw new Error((await r.json()).message);
-}
-async function persist(ok){
-  render();const c=cfg(),pend=JSON.parse(LS.pending||'[]');
-  if(!(c.t&&c.o&&c.r)){msg(ok+' Saved in this browser only – add GitHub settings to sync.');return;}
-  try{await gh(c,pend);LS.pending='[]';msg(ok+' Saved to GitHub ✓ (site updates in ~1 min)');}
-  catch(e){msg(ok+' GitHub save failed ('+e.message+'). Kept in this browser.');}
-}
-$('go').onclick=async()=>{
-  const raw=$('w').value.trim();if(!raw)return;msg('Looking up…');
-  try{const p=await resolve(raw),type=$('lt').value||p.type;
-    $('pde').value=p.de;$('pen').value=p.en;$('pt').value=type;
-    $('pp').value=$('lp').value||await guessTopic(p.en);$('prev').classList.remove('hide');
-    msg('Check translation, type and topic (edit if needed), then save.');}
-  catch(e){msg('Lookup failed: '+e.message);}
-};
-$('save').onclick=()=>{
-  const de=$('pde').value.trim(),en=$('pen').value.trim();if(!de||!en)return;
-  addOp({op:'word',de,en,type:$('pt').value,topic:$('pp').value});$('prev').classList.add('hide');$('w').value='';persist('Word added.');
-};
-/* file import: lines "German;English" or a single word. Optional header line "english;german" swaps columns. */
-function parseFile(txt){
-  const rows=txt.replace(/^\uFEFF/,'').split(/\r?\n/).map(l=>l.trim()).filter(l=>l&&!l.startsWith('#'));
-  let swap=false;
-  if(rows.length&&/^english\s*[;\t|=,]\s*german$/i.test(rows[0])){swap=true;rows.shift();}
-  else if(rows.length&&/^german\s*[;\t|=,]\s*english$/i.test(rows[0]))rows.shift();
-  const out=rows.map(r=>{const m=r.match(/^(.*?)\s*[;\t|=,]\s*(.+)$/);if(!m)return{one:r};
-    let[a,b]=[m[1],m[2]];if(swap||/^to\s+/i.test(a))[a,b]=[b,a];return{de:a,en:b};});
-  const t=txt.match(/^#\s*type\s*[:=]\s*(\w+)/im);out.type=t&&TYPES[t[1].toLowerCase()]?t[1].toLowerCase():null;return out;
-}
-async function importFile(file,topic){
-  const rows=parseFile(await file.text());let n=0,bad=0;
-  for(const[i,r]of rows.entries()){
-    msg(`Processing ${i+1}/${rows.length}…`);
-    try{let p=r;
-      if(r.one){p=await resolve(r.one);if(rows.type)p.type=rows.type;await new Promise(s=>setTimeout(s,400));}
-      else{p.type=rows.type||await typeOf(p.de,p.en);if(p.type==='verbs'&&!/^to\s+/i.test(p.en))p.en='to '+p.en;}
-      if(p.de&&p.en){addOp({op:'word',de:p.de,en:p.en,type:p.type,topic});n++;}else bad++;}catch{bad++;}
-  }
-  return{n,bad};
-}
-const rep=r=>`${r.n} words added`+(r.bad?` (${r.bad} failed)`:'')+'.';
-$('tpg').onclick=async()=>{
-  const name=$('tpn').value.trim();if(!name)return msg('Enter a topic name.');
-  const slug=name.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9]+/g,'_').replace(/^_|_$/g,'');
-  if(!slug)return msg('Please use letters or numbers in the name.');
-  const key='t_'+slug;if(data.topics[key])return msg('That topic already exists.');
-  addOp({op:'topic',key,title:name});msg('Checking other topics for related words…');
-  const mv=await pullWords(key);
-  const f=$('tpf').files[0];let t=`Topic “${name}” created.`+(mv?` ${mv} related words moved in.`:'');
-  if(f)t+=' '+rep(await importFile(f,key));
-  $('tpn').value='';$('tpf').value='';persist(t);
-};
-$('tfg').onclick=async()=>{
-  const f=$('tff').files[0];if(!f)return msg('Choose a file first.');
-  const t=rep(await importFile(f,$('tfs').value));$('tff').value='';persist(t);
-};
-/* ---------- mastered words (stored in this browser) ---------- */
-const MS=new Set(JSON.parse(LS.mastered||'[]')),mkey=w=>w.de+'|'+w.en,saveMS=()=>LS.mastered=JSON.stringify([...MS]);
-const esc=s=>s.replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
-const stem=w=>w.de.replace(/^(der|die|das)\s+/i,'');
-const letter=w=>{const c=stem(w).normalize('NFD').replace(/[\u0300-\u036f]/g,'').charAt(0).toUpperCase();return /[A-Z]/.test(c)?c:'Misc.';};
-let shown=[];
-const mcount=()=>$('mcnt').textContent=`${shown.filter(w=>MS.has(mkey(w))).length} of ${shown.length} mastered`;
-let mView=null,mSel={az:'A',topic:null,type:null};
-function showAZ(){
-  $('mv').innerHTML=[['topic','BY TOPIC'],['type','BY WORD TYPE'],['az','ALPHABETICAL']].map(([k,t])=>`<button class="${k===mView?'on':''}" data-v="${k}">${t}</button>`).join('');
-  if(!mView){$('az').innerHTML='';$('msl').innerHTML='';return;}
-  const items=mView==='az'?[...'ABCDEFGHIJKLMNOPQRSTUVWXYZ','Misc.'].map(l=>[l,l]):mView==='topic'?Object.entries(data.topics):Object.entries(TYPES);
-  if(!items.some(i=>i[0]===mSel[mView]))mSel[mView]=items[0][0];
-  $('az').innerHTML=items.map(([k,t])=>`<button class="${k===mSel[mView]?'on':''}" data-l="${esc(k)}">${esc(t)}</button>`).join('');
-  const sel=mSel[mView],f=mView==='az'?w=>letter(w)===sel:mView==='topic'?w=>w.topic===sel:w=>w.type===sel;
-  shown=data.words.filter(f).sort((a,b)=>stem(a).localeCompare(stem(b),'de'));
-  $('msl').innerHTML='<p class="note" id="mcnt"></p><div class="wl">'+shown.map((w,i)=>`<label><input type="checkbox" data-i="${i}" ${MS.has(mkey(w))?'checked':''}><span>${esc(w.de)}</span><small>${esc(w.en)}</small></label>`).join('')+'</div>';
-  mcount();
-}
-$('mv').onclick=e=>{const v=e.target.dataset.v;if(v){mView=v;showAZ();}};
-$('msB').onclick=()=>{tg('ms');$('ms').classList.contains('hide')?render():showAZ();};
-$('az').onclick=e=>{const l=e.target.dataset.l;if(l){mSel[mView]=l;showAZ();}};
-$('msl').onchange=e=>{const i=e.target.dataset.i;if(i==null)return;const k=mkey(shown[i]);e.target.checked?MS.add(k):MS.delete(k);saveMS();mcount();};
-/* mastered list <-> GitHub (mastered.json). Save = overwrite GitHub with this browser's list; Load = add GitHub's list to this browser's. */
-const mUrl=c=>`https://api.github.com/repos/${c.o}/${c.r}/contents/mastered.json`,mH=c=>({Authorization:'Bearer '+c.t,Accept:'application/vnd.github+json'});
-$('msS').onclick=async()=>{const c=cfg();if(!(c.t&&c.o&&c.r))return msg('Add your GitHub settings first.');
-  try{const g=await fetch(mUrl(c)+'?ref='+c.b,{headers:mH(c)}),sha=g.ok?(await g.json()).sha:undefined;
-    const r=await fetch(mUrl(c),{method:'PUT',headers:mH(c),body:JSON.stringify({message:'Update mastered words',branch:c.b,content:btoa(unescape(encodeURIComponent(JSON.stringify([...MS])))),...(sha?{sha}:{})})});
-    if(!r.ok)throw new Error((await r.json()).message);msg(`Saved ${MS.size} mastered words to GitHub ✓`);}
-  catch(e){msg('Save failed: '+e.message);}};
-$('msL').onclick=async()=>{const c=cfg();if(!(c.t&&c.o&&c.r))return msg('Add your GitHub settings first.');
-  try{const g=await fetch(mUrl(c)+'?ref='+c.b,{headers:mH(c)});if(!g.ok)return msg('Nothing saved on GitHub yet.');
-    const a=JSON.parse(decodeURIComponent(escape(atob((await g.json()).content.replace(/\n/g,'')))));
-    a.forEach(k=>MS.add(k));saveMS();render();if(!$('ms').classList.contains('hide'))showAZ();msg(`Loaded – ${MS.size} mastered words in total.`);}
-  catch(e){msg('Load failed: '+e.message);}};
-/* new topic: pull in words from other topics that fit the new topic better (free Datamuse word-association data) */
-async function pullWords(key){
-  const h=await hint(data.topics[key]);let n=0;
-  for(const w of data.words){
-    if(w.topic===key)continue;const e=w.en.replace(/^to\s+/i,'').toLowerCase();if(!h.has(e))continue;
-    if(w.topic!=='misc'&&(await hint(data.topics[w.topic])).has(e))continue;
-    addOp({op:'move',de:w.de,en:w.en,topic:key});n++;}
-  return n;}
-/* ---------- quiz mode toggle (NORMAL / MASTERY) ---------- */
-let MODE=LS.mode==='normal'?'normal':'mastery';
-function setMode(m){MODE=m;LS.mode=m;document.querySelectorAll('#mode button').forEach(b=>b.classList.toggle('on',b.dataset.m===m));}
-$('mode').onclick=e=>{if(e.target.dataset.m)setMode(e.target.dataset.m);};setMode(MODE);
-$('retry').onclick=()=>start(cur.title,cur.ws);
-/* ---------- organize Miscellaneous ---------- */
-const CANDS=[['Food & Drink',['food','drink']],['Family',['family']],['Body & Health',['body','health']],['Animals',['animal']],['Weather & Nature',['weather','nature']],['Clothing',['clothing']],['Home',['house','furniture']],['Transport & Travel',['transport','travel']],['Work & Money',['work','money']],['Feelings',['emotion','feeling']],['Time',['time','calendar']],['Colors',['color']],['Technology',['technology','computer']],['Sports & Leisure',['sport','hobby']],['Music & Arts',['music','art']],['Law & Politics',['law','politics']],['School & Language',['school','language']],['Shopping',['shop','store']],['City & Places',['city','building']],['Science',['science','physics']]];
-const hset=async qs=>{const s=new Set();for(const q of qs)(await hint(q)).forEach(x=>s.add(x));return s;};
-const fits=(w,h)=>{const e=w.en.replace(/^to\s+/i,'').toLowerCase().trim();return h.has(e)||h.has(e.split(/[\s\/]+/).pop());};
-const slugOf=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9]+/g,'_').replace(/^_|_$/g,'');
-let props=[];
-$('orgB').onclick=async()=>{
-  msg('Organizing Miscellaneous… this can take a minute.');$('org').classList.add('hide');
-  let moved=0,fixed=0;const tops=Object.keys(data.topics).filter(k=>k!=='misc'),hs={},rest=[];
-  for(const k of tops)hs[k]=await hint(data.topics[k]);
-  for(const w of data.words.filter(w=>w.topic==='misc')){const k=tops.find(k=>fits(w,hs[k]));if(k){addOp({op:'move',de:w.de,en:w.en,topic:k});moved++;}else rest.push(w);}
-  data.words.filter(w=>w.type==='misc').forEach(w=>{addOp({op:'retype',de:w.de,en:w.en,type:guessType(w.de,w.en)});fixed++;});
-  const have=new Set(Object.values(data.topics).map(norm)),left=new Set(rest);props=[];
-  for(const[name,qs]of CANDS){if(have.has(norm(name)))continue;const h=await hset(qs),g=[...left].filter(w=>fits(w,h));
-    if(g.length>=10){g.forEach(w=>left.delete(w));props.push({name,words:g});}}
-  if(moved||fixed)await persist(`${moved} words moved to existing topics`+(fixed?`, ${fixed} word types fixed`:'')+'.');
-  else msg('No Miscellaneous word fits an existing topic.');
-  if(props.length){$('orgl').innerHTML=props.map(g=>`<div class="prop"><input type="checkbox" checked><input type="text" value="${esc(g.name)}"><small>${g.words.length} words: ${esc(g.words.slice(0,5).map(w=>w.de).join(', '))}…</small></div>`).join('');
-    $('org').classList.remove('hide');msg($('msg').textContent+` ${props.length} possible new topics found below.`);}
-  else if(!moved&&!fixed)msg('Nothing to organize right now.');
-};
-$('orgG').onclick=()=>{let n=0,t=0;
-  document.querySelectorAll('#orgl .prop').forEach((row,i)=>{
-    if(!row.querySelector('input[type=checkbox]').checked)return;
-    const name=row.querySelector('input[type=text]').value.trim(),slug=slugOf(name);if(!slug)return;
-    const key='t_'+slug;if(!data.topics[key])addOp({op:'topic',key,title:name});t++;
-    props[i].words.forEach(w=>{addOp({op:'move',de:w.de,en:w.en,topic:key});n++;});});
-  $('org').classList.add('hide');persist(`${t} topics created, ${n} words moved.`);};
-load();</script></body></html>
+<script src="js/data.js"></script>
+<script src="js/engine.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
