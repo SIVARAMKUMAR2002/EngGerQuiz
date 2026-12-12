@@ -1030,7 +1030,7 @@
    "de": "fragen",
    "en": "to ask",
    "type": "verbs",
-   "topic": "misc"
+   "topic": "t_food_drink"
   },
   {
    "de": "kennen",
@@ -1900,7 +1900,7 @@
    "de": "beenden",
    "en": "to finish",
    "type": "verbs",
-   "topic": "misc"
+   "topic": "t_food_drink"
   },
   {
    "de": "aufhören",
@@ -5320,7 +5320,7 @@
    "de": "fressen",
    "en": "to devour",
    "type": "verbs",
-   "topic": "misc"
+   "topic": "t_food_drink"
   },
   {
    "de": "fügen",
@@ -5692,7 +5692,7 @@
    "de": "konzentrieren",
    "en": "to concentrate",
    "type": "verbs",
-   "topic": "misc"
+   "topic": "t_food_drink"
   },
   {
    "de": "kopieren",
@@ -7570,7 +7570,7 @@
    "de": "der Soldat",
    "en": "soldier",
    "type": "nouns",
-   "topic": "misc"
+   "topic": "t_food_drink"
   },
   {
    "de": "der König",
@@ -8050,7 +8050,7 @@
    "de": "die Zwiebel",
    "en": "onion",
    "type": "nouns",
-   "topic": "misc"
+   "topic": "t_food_drink"
   },
   {
    "de": "die Karotte",
@@ -8062,7 +8062,7 @@
    "de": "der Salat",
    "en": "salad",
    "type": "nouns",
-   "topic": "misc"
+   "topic": "t_food_drink"
   },
   {
    "de": "der Reis",
@@ -8104,7 +8104,7 @@
    "de": "der Zucker",
    "en": "sugar",
    "type": "nouns",
-   "topic": "misc"
+   "topic": "t_food_drink"
   },
   {
    "de": "das Salz",
@@ -8908,7 +8908,7 @@
    "de": "das Blatt",
    "en": "leaf",
    "type": "nouns",
-   "topic": "misc"
+   "topic": "t_food_drink"
   },
   {
    "de": "die Blume",
@@ -11758,7 +11758,7 @@
    "de": "die Portion",
    "en": "portion",
    "type": "nouns",
-   "topic": "misc"
+   "topic": "t_food_drink"
   },
   {
    "de": "der Imbiss",
@@ -13852,7 +13852,7 @@
    "de": "der Schnurrbart",
    "en": "mustache",
    "type": "nouns",
-   "topic": "misc"
+   "topic": "t_food_drink"
   },
   {
    "de": "die Glatze",
@@ -15166,7 +15166,7 @@
    "de": "jung",
    "en": "young",
    "type": "adjectives",
-   "topic": "misc"
+   "topic": "t_food_drink"
   },
   {
    "de": "erwachsen",
@@ -15754,7 +15754,7 @@
    "de": "üblich",
    "en": "usual",
    "type": "adjectives",
-   "topic": "misc"
+   "topic": "t_food_drink"
   },
   {
    "de": "gewöhnlich",
@@ -18106,7 +18106,7 @@
    "de": "gierig",
    "en": "greedy",
    "type": "adjectives",
-   "topic": "misc"
+   "topic": "t_food_drink"
   },
   {
    "de": "gütig",
@@ -18736,7 +18736,7 @@
    "de": "verdorben",
    "en": "spoiled",
    "type": "adjectives",
-   "topic": "misc"
+   "topic": "t_food_drink"
   },
   {
    "de": "abgelaufen",
@@ -18778,7 +18778,7 @@
    "de": "cremig",
    "en": "creamy",
    "type": "adjectives",
-   "topic": "misc"
+   "topic": "t_food_drink"
   },
   {
    "de": "flüssig",
@@ -18922,7 +18922,7 @@
    "de": "vegan",
    "en": "vegan",
    "type": "adjectives",
-   "topic": "misc"
+   "topic": "t_food_drink"
   },
   {
    "de": "biologisch",
@@ -19096,7 +19096,7 @@
    "de": "ungenießbar",
    "en": "inedible",
    "type": "adjectives",
-   "topic": "misc"
+   "topic": "t_food_drink"
   },
   {
    "de": "saisonal",
@@ -21544,7 +21544,7 @@
    "de": "weniger",
    "en": "less",
    "type": "adverbs",
-   "topic": "misc"
+   "topic": "t_food_drink"
   },
   {
    "de": "mindestens",
@@ -22834,7 +22834,7 @@
    "de": "bäuchlings",
    "en": "on one's stomach",
    "type": "adverbs",
-   "topic": "misc"
+   "topic": "t_food_drink"
   },
   {
    "de": "jählings",
@@ -22930,7 +22930,7 @@
    "de": "notgedrungen",
    "en": "of necessity",
    "type": "adverbs",
-   "topic": "misc"
+   "topic": "t_food_drink"
   },
   {
    "de": "selbstredend",
@@ -23464,6 +23464,8544 @@
    "de": "mancherorts",
    "en": "in some places",
    "type": "adverbs",
+   "topic": "misc"
+  },
+  {
+   "de": "abonnieren",
+   "en": "to subscribe",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "adoptieren",
+   "en": "to adopt",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "agieren",
+   "en": "to act",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "alarmieren",
+   "en": "to alert",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "amüsieren",
+   "en": "to amuse",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "animieren",
+   "en": "to encourage",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "annullieren",
+   "en": "to annul",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "applaudieren",
+   "en": "to applaud",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "argumentieren",
+   "en": "to argue",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "arrangieren",
+   "en": "to arrange",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "assistieren",
+   "en": "to assist",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "attackieren",
+   "en": "to attack",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "balancieren",
+   "en": "to balance",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "basieren",
+   "en": "to be based",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "blamieren",
+   "en": "to embarrass",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "boykottieren",
+   "en": "to boycott",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "campen",
+   "en": "to camp",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "chatten",
+   "en": "to chat",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "definieren",
+   "en": "to define",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "demonstrieren",
+   "en": "to demonstrate",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "deponieren",
+   "en": "to deposit",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "designen",
+   "en": "to design",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "desinfizieren",
+   "en": "to disinfect",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "diagnostizieren",
+   "en": "to diagnose",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "dirigieren",
+   "en": "to conduct",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "diskriminieren",
+   "en": "to discriminate",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "dokumentieren",
+   "en": "to document",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "dominieren",
+   "en": "to dominate",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "dosieren",
+   "en": "to dose",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "dressieren",
+   "en": "to train",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "eliminieren",
+   "en": "to eliminate",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "emigrieren",
+   "en": "to emigrate",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "engagieren",
+   "en": "to hire",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "existieren",
+   "en": "to exist",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "experimentieren",
+   "en": "to experiment",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "exportieren",
+   "en": "to export",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "extrahieren",
+   "en": "to extract",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "faszinieren",
+   "en": "to fascinate",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "fixieren",
+   "en": "to fix",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "formulieren",
+   "en": "to formulate",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "frisieren",
+   "en": "to style hair",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "funktionieren",
+   "en": "to function",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "gratulieren",
+   "en": "to congratulate",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "harmonieren",
+   "en": "to harmonize",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "identifizieren",
+   "en": "to identify",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "ignorieren",
+   "en": "to ignore",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "illustrieren",
+   "en": "to illustrate",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "imitieren",
+   "en": "to imitate",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "importieren",
+   "en": "to import",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "improvisieren",
+   "en": "to improvise",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "inszenieren",
+   "en": "to stage",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "integrieren",
+   "en": "to integrate",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "interpretieren",
+   "en": "to interpret",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "intervenieren",
+   "en": "to intervene",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "interviewen",
+   "en": "to interview",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "irritieren",
+   "en": "to irritate",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "isolieren",
+   "en": "to isolate",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "jonglieren",
+   "en": "to juggle",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "kombinieren",
+   "en": "to combine",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "kommandieren",
+   "en": "to command",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "kommentieren",
+   "en": "to comment",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "kommunizieren",
+   "en": "to communicate",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "konkurrieren",
+   "en": "to compete",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "konsumieren",
+   "en": "to consume",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "kontaktieren",
+   "en": "to contact",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "korrespondieren",
+   "en": "to correspond",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "kultivieren",
+   "en": "to cultivate",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "kurieren",
+   "en": "to cure",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "lackieren",
+   "en": "to varnish",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "legalisieren",
+   "en": "to legalize",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "legitimieren",
+   "en": "to legitimize",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "lokalisieren",
+   "en": "to locate",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "manipulieren",
+   "en": "to manipulate",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "massieren",
+   "en": "to massage",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "mobilisieren",
+   "en": "to mobilize",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "modernisieren",
+   "en": "to modernize",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "montieren",
+   "en": "to assemble",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "motivieren",
+   "en": "to motivate",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "musizieren",
+   "en": "to make music",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "nominieren",
+   "en": "to nominate",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "notieren",
+   "en": "to note down",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "nummerieren",
+   "en": "to number",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "optimieren",
+   "en": "to optimize",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "orientieren",
+   "en": "to orient",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "parodieren",
+   "en": "to parody",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "pausieren",
+   "en": "to pause",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "polieren",
+   "en": "to polish",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "präsentieren",
+   "en": "to present",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "praktizieren",
+   "en": "to practice",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "produzieren",
+   "en": "to produce",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "profitieren",
+   "en": "to profit",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "programmieren",
+   "en": "to program",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "promovieren",
+   "en": "to earn a doctorate",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "provozieren",
+   "en": "to provoke",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "quittieren",
+   "en": "to acknowledge",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "realisieren",
+   "en": "to realize",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "rebellieren",
+   "en": "to rebel",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "recyceln",
+   "en": "to recycle",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "reduzieren",
+   "en": "to reduce",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "registrieren",
+   "en": "to register",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "regulieren",
+   "en": "to regulate",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "reklamieren",
+   "en": "to complain",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "rekonstruieren",
+   "en": "to reconstruct",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "resignieren",
+   "en": "to resign",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "revanchieren",
+   "en": "to get even",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "sabotieren",
+   "en": "to sabotage",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "sanieren",
+   "en": "to renovate",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "servieren",
+   "en": "to serve",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "signalisieren",
+   "en": "to signal",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "simulieren",
+   "en": "to simulate",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "spekulieren",
+   "en": "to speculate",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "spezialisieren",
+   "en": "to specialize",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "sponsern",
+   "en": "to sponsor",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "stabilisieren",
+   "en": "to stabilize",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "stationieren",
+   "en": "to station",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "stornieren",
+   "en": "to cancel",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "strapazieren",
+   "en": "to strain",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "symbolisieren",
+   "en": "to symbolize",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "sympathisieren",
+   "en": "to sympathize",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "synchronisieren",
+   "en": "to synchronize",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "tolerieren",
+   "en": "to tolerate",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "transportieren",
+   "en": "to transport",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "transformieren",
+   "en": "to transform",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "variieren",
+   "en": "to vary",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "verifizieren",
+   "en": "to verify",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "vibrieren",
+   "en": "to vibrate",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "visualisieren",
+   "en": "to visualize",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "beißen",
+   "en": "to bite",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "biegen",
+   "en": "to bend",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "blasen",
+   "en": "to blow",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "dreschen",
+   "en": "to thresh",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "erlöschen",
+   "en": "to go out",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "gären",
+   "en": "to ferment",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "geschehen",
+   "en": "to happen",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "glimmen",
+   "en": "to glimmer",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "kneifen",
+   "en": "to pinch",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "laden",
+   "en": "to load",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "meiden",
+   "en": "to avoid",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "melken",
+   "en": "to milk",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "preisen",
+   "en": "to praise",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "quellen",
+   "en": "to well up",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "reiben",
+   "en": "to rub",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "rinnen",
+   "en": "to run",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "saufen",
+   "en": "to guzzle",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "saugen",
+   "en": "to suck",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "schelten",
+   "en": "to scold",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "scheren",
+   "en": "to shear",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "schießen",
+   "en": "to shoot",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "schinden",
+   "en": "to flay",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "schleifen",
+   "en": "to grind",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "schlingen",
+   "en": "to wind",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "schmeißen",
+   "en": "to chuck",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "schnauben",
+   "en": "to snort",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "schwellen",
+   "en": "to swell",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "schwinden",
+   "en": "to dwindle",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "sieden",
+   "en": "to simmer",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "speien",
+   "en": "to spew",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "spinnen",
+   "en": "to spin",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "stieben",
+   "en": "to fly about",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "stinken",
+   "en": "to stink",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "verderben",
+   "en": "to spoil",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "verdrießen",
+   "en": "to vex",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "weben",
+   "en": "to weave",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "weichen",
+   "en": "to yield",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "winden",
+   "en": "to wind",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "wringen",
+   "en": "to wring",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "zeihen",
+   "en": "to accuse",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "abarbeiten",
+   "en": "to work off",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "abbestellen",
+   "en": "to cancel an order",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "abbezahlen",
+   "en": "to pay off",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "abdecken",
+   "en": "to cover",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "abdrehen",
+   "en": "to turn off",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "abdrücken",
+   "en": "to pull the trigger",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "abfangen",
+   "en": "to intercept",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "abfinden",
+   "en": "to compensate",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "abfliegen",
+   "en": "to take off",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "abfragen",
+   "en": "to quiz",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "abgrenzen",
+   "en": "to delimit",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "abhauen",
+   "en": "to clear off",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "abhören",
+   "en": "to listen in on",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "abkaufen",
+   "en": "to buy from",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "abkühlen",
+   "en": "to cool down",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "abladen",
+   "en": "to unload",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "ablegen",
+   "en": "to put down",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "ablösen",
+   "en": "to relieve",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "abpacken",
+   "en": "to pack",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "abräumen",
+   "en": "to clear away",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "abreisen",
+   "en": "to leave",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "abreißen",
+   "en": "to tear down",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "abrufen",
+   "en": "to retrieve",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "abrunden",
+   "en": "to round off",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "absaugen",
+   "en": "to vacuum",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "abschaffen",
+   "en": "to abolish",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "abschätzen",
+   "en": "to estimate",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "abschicken",
+   "en": "to send off",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "abschießen",
+   "en": "to shoot down",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "abschleppen",
+   "en": "to tow",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "abschrecken",
+   "en": "to deter",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "absenden",
+   "en": "to dispatch",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "absondern",
+   "en": "to secrete",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "abspeichern",
+   "en": "to save",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "absperren",
+   "en": "to cordon off",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "abspielen",
+   "en": "to play back",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "absprechen",
+   "en": "to arrange",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "abspülen",
+   "en": "to rinse off",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "abstammen",
+   "en": "to descend",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "abstellen",
+   "en": "to park",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "absteigen",
+   "en": "to dismount",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "abstürzen",
+   "en": "to crash",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "abwägen",
+   "en": "to weigh up",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "abwehren",
+   "en": "to ward off",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "abweichen",
+   "en": "to deviate",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "abweisen",
+   "en": "to turn away",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "abwenden",
+   "en": "to avert",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "abwerten",
+   "en": "to devalue",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "abwickeln",
+   "en": "to process",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "abzahlen",
+   "en": "to pay off",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "abziehen",
+   "en": "to deduct",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "anbauen",
+   "en": "to cultivate",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "anbinden",
+   "en": "to tie up",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "anbraten",
+   "en": "to sear",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "anbrennen",
+   "en": "to burn",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "andrehen",
+   "en": "to turn on",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "anfassen",
+   "en": "to touch",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "anfertigen",
+   "en": "to produce",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "anfreunden",
+   "en": "to befriend",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "anführen",
+   "en": "to lead",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "angeln",
+   "en": "to fish",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "anhalten",
+   "en": "to stop",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "anhängen",
+   "en": "to attach",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "anhören",
+   "en": "to listen to",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "ankreuzen",
+   "en": "to tick",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "ankurbeln",
+   "en": "to boost",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "anlächeln",
+   "en": "to smile at",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "anlegen",
+   "en": "to invest",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "anleiten",
+   "en": "to instruct",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "anlocken",
+   "en": "to attract",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "anmalen",
+   "en": "to paint",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "anmerken",
+   "en": "to notice",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "anpacken",
+   "en": "to tackle",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "anpflanzen",
+   "en": "to plant",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "anreden",
+   "en": "to address",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "anreisen",
+   "en": "to arrive",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "anreizen",
+   "en": "to stimulate",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "anrichten",
+   "en": "to cause",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "anrühren",
+   "en": "to mix",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "ansagen",
+   "en": "to announce",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "ansammeln",
+   "en": "to accumulate",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "ansaugen",
+   "en": "to suck in",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "anschaffen",
+   "en": "to acquire",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "anschauen",
+   "en": "to look at",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "anschicken",
+   "en": "to prepare to",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "anschließen",
+   "en": "to connect",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "anschnallen",
+   "en": "to buckle up",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "anschreiben",
+   "en": "to write to",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "anschreien",
+   "en": "to shout at",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "ansiedeln",
+   "en": "to settle",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "anspringen",
+   "en": "to start",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "anstecken",
+   "en": "to infect",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "ansteigen",
+   "en": "to rise",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "anstoßen",
+   "en": "to toast",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "anstreichen",
+   "en": "to paint",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "anvertrauen",
+   "en": "to entrust",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "anwachsen",
+   "en": "to increase",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "anwählen",
+   "en": "to dial",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "anweisen",
+   "en": "to instruct",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "anwerben",
+   "en": "to recruit",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "anzahlen",
+   "en": "to pay a deposit",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "anzweifeln",
+   "en": "to question",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "aufatmen",
+   "en": "to breathe a sigh of relief",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "aufbessern",
+   "en": "to improve",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "aufblasen",
+   "en": "to inflate",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "aufblühen",
+   "en": "to blossom",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "aufbrauchen",
+   "en": "to use up",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "aufdrehen",
+   "en": "to turn up",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "aufdrängen",
+   "en": "to impose",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "aufessen",
+   "en": "to eat up",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "auffangen",
+   "en": "to catch",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "auffinden",
+   "en": "to locate",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "aufflammen",
+   "en": "to flare up",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "auffressen",
+   "en": "to gobble up",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "aufgehen",
+   "en": "to rise",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "aufgreifen",
+   "en": "to pick up",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "aufhalten",
+   "en": "to delay",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "aufhellen",
+   "en": "to brighten",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "aufholen",
+   "en": "to catch up",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "aufkaufen",
+   "en": "to buy up",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "aufklappen",
+   "en": "to flip open",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "aufkleben",
+   "en": "to stick on",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "aufkommen",
+   "en": "to arise",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "aufkochen",
+   "en": "to bring to a boil",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "auflegen",
+   "en": "to put on",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "auflisten",
+   "en": "to list",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "aufmuntern",
+   "en": "to cheer up",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "aufnähen",
+   "en": "to sew on",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "aufpumpen",
+   "en": "to pump up",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "aufrechterhalten",
+   "en": "to maintain",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "aufreißen",
+   "en": "to tear open",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "aufrichten",
+   "en": "to straighten up",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "aufrufen",
+   "en": "to call up",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "aufrunden",
+   "en": "to round up",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "aufsagen",
+   "en": "to recite",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "aufschlagen",
+   "en": "to open",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "aufschließen",
+   "en": "to unlock",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "aufschneiden",
+   "en": "to cut open",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "aufschieben",
+   "en": "to put off",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "aufschrecken",
+   "en": "to startle",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "aufschreien",
+   "en": "to cry out",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "aufsetzen",
+   "en": "to put on",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "aufspringen",
+   "en": "to jump up",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "aufstapeln",
+   "en": "to pile up",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "aufstellen",
+   "en": "to set up",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "aufsteigen",
+   "en": "to ascend",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "aufstocken",
+   "en": "to increase",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "aufstoßen",
+   "en": "to burp",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "aufsuchen",
+   "en": "to visit",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "auftauchen",
+   "en": "to appear",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "auftauen",
+   "en": "to thaw",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "aufteilen",
+   "en": "to divide",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "auftischen",
+   "en": "to serve up",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "auftragen",
+   "en": "to apply",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "auftreten",
+   "en": "to appear",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "aufwärmen",
+   "en": "to warm up",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "aufwecken",
+   "en": "to wake up",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "aufwerten",
+   "en": "to upgrade",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "aufwirbeln",
+   "en": "to stir up",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "aufziehen",
+   "en": "to raise",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "aufzwingen",
+   "en": "to impose",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "ausarbeiten",
+   "en": "to elaborate",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "ausatmen",
+   "en": "to breathe out",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "ausbaden",
+   "en": "to take the consequences",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "ausbauen",
+   "en": "to expand",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "ausbessern",
+   "en": "to repair",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "ausbreiten",
+   "en": "to spread out",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "ausbrechen",
+   "en": "to break out",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "ausbrennen",
+   "en": "to burn out",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "auschecken",
+   "en": "to check out",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "ausdehnen",
+   "en": "to extend",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "ausdenken",
+   "en": "to think up",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "ausfahren",
+   "en": "to drive out",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "ausfragen",
+   "en": "to interrogate",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "ausführen",
+   "en": "to carry out",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "ausgleichen",
+   "en": "to balance",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "aushalten",
+   "en": "to endure",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "aushelfen",
+   "en": "to help out",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "aushöhlen",
+   "en": "to hollow out",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "auskennen",
+   "en": "to know one's way around",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "auskommen",
+   "en": "to get by",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "auskundschaften",
+   "en": "to scout",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "auslachen",
+   "en": "to laugh at",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "ausladen",
+   "en": "to unload",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "auslagern",
+   "en": "to outsource",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "auslassen",
+   "en": "to omit",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "auslaufen",
+   "en": "to leak",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "auslegen",
+   "en": "to lay out",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "ausliefern",
+   "en": "to deliver",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "auslöschen",
+   "en": "to extinguish",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "auslösen",
+   "en": "to trigger",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "ausloten",
+   "en": "to sound out",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "ausmalen",
+   "en": "to color in",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "ausmisten",
+   "en": "to muck out",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "ausnehmen",
+   "en": "to exempt",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "ausplaudern",
+   "en": "to blab",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "ausprägen",
+   "en": "to shape",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "auspressen",
+   "en": "to squeeze out",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "ausradieren",
+   "en": "to erase",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "ausrechnen",
+   "en": "to work out",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "ausreichen",
+   "en": "to suffice",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "ausreisen",
+   "en": "to leave the country",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "ausrichten",
+   "en": "to align",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "ausrollen",
+   "en": "to roll out",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "ausrufen",
+   "en": "to proclaim",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "ausrüsten",
+   "en": "to equip",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "ausrutschen",
+   "en": "to slip",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "aussagen",
+   "en": "to testify",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "aussaugen",
+   "en": "to suck out",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "aussäen",
+   "en": "to sow",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "ausscheiden",
+   "en": "to drop out",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "ausschenken",
+   "en": "to pour",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "ausschlafen",
+   "en": "to sleep in",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "ausschlagen",
+   "en": "to refuse",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "ausschneiden",
+   "en": "to cut out",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "ausschreiben",
+   "en": "to announce",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "ausschütten",
+   "en": "to pour out",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "aussenden",
+   "en": "to emit",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "aussetzen",
+   "en": "to suspend",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "aussortieren",
+   "en": "to sort out",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "ausspähen",
+   "en": "to spy out",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "ausspielen",
+   "en": "to play out",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "ausstatten",
+   "en": "to equip",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "ausstehen",
+   "en": "to be outstanding",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "aussterben",
+   "en": "to die out",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "ausstoßen",
+   "en": "to emit",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "ausstrahlen",
+   "en": "to broadcast",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "ausstreichen",
+   "en": "to cross out",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "aussuchen",
+   "en": "to select",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "austeilen",
+   "en": "to distribute",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "austragen",
+   "en": "to deliver",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "austreten",
+   "en": "to leave",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "austrinken",
+   "en": "to drink up",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "austrocknen",
+   "en": "to dry out",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "ausüben",
+   "en": "to practice",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "auswaschen",
+   "en": "to wash out",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "auswechseln",
+   "en": "to replace",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "ausweichen",
+   "en": "to dodge",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "ausweisen",
+   "en": "to expel",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "auswerfen",
+   "en": "to cast out",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "auswiegen",
+   "en": "to weigh out",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "auszahlen",
+   "en": "to pay out",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "auszeichnen",
+   "en": "to honor",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "auszählen",
+   "en": "to count out",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "einarbeiten",
+   "en": "to familiarize",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "einatmen",
+   "en": "to breathe in",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "einbilden",
+   "en": "to imagine",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "einbinden",
+   "en": "to integrate",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "einbürgern",
+   "en": "to naturalize",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "eindecken",
+   "en": "to stock up",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "einfädeln",
+   "en": "to thread",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "einfahren",
+   "en": "to drive in",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "einfangen",
+   "en": "to capture",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "einfrieren",
+   "en": "to freeze",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "einführen",
+   "en": "to introduce",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "eingehen",
+   "en": "to enter into",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "eingliedern",
+   "en": "to incorporate",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "einhängen",
+   "en": "to hang up",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "einholen",
+   "en": "to catch up with",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "einkesseln",
+   "en": "to surround",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "einklagen",
+   "en": "to sue for",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "einkreisen",
+   "en": "to encircle",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "einlaufen",
+   "en": "to arrive",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "einleben",
+   "en": "to settle in",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "einleiten",
+   "en": "to initiate",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "einleuchten",
+   "en": "to make sense",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "einlenken",
+   "en": "to give way",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "einlesen",
+   "en": "to read in",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "einlullen",
+   "en": "to lull",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "einnicken",
+   "en": "to nod off",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "einnisten",
+   "en": "to nest",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "einplanen",
+   "en": "to include",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "einprägen",
+   "en": "to impress",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "einreiben",
+   "en": "to rub in",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "einreichen",
+   "en": "to submit",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "einreisen",
+   "en": "to enter a country",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "einreißen",
+   "en": "to tear",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "einrenken",
+   "en": "to put right",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "einrücken",
+   "en": "to indent",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "einsacken",
+   "en": "to bag",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "einsalzen",
+   "en": "to salt",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "einschätzen",
+   "en": "to assess",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "einschenken",
+   "en": "to pour",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "einschicken",
+   "en": "to send in",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "einschlagen",
+   "en": "to smash",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "einschleichen",
+   "en": "to sneak in",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "einschmelzen",
+   "en": "to melt down",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "einschreiben",
+   "en": "to enroll",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "einschreiten",
+   "en": "to intervene",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "einschüchtern",
+   "en": "to intimidate",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "einsehen",
+   "en": "to realize",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "einsenden",
+   "en": "to send in",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "einsinken",
+   "en": "to sink in",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "einsperren",
+   "en": "to lock up",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "einspringen",
+   "en": "to stand in",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "einstecken",
+   "en": "to pocket",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "einstellen",
+   "en": "to adjust",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "einstufen",
+   "en": "to classify",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "einstürzen",
+   "en": "to collapse",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "eintauchen",
+   "en": "to immerse",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "eintauschen",
+   "en": "to exchange",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "einteilen",
+   "en": "to divide",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "eintreffen",
+   "en": "to arrive",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "eintreiben",
+   "en": "to collect",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "einüben",
+   "en": "to rehearse",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "einwandern",
+   "en": "to immigrate",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "einweihen",
+   "en": "to inaugurate",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "einweisen",
+   "en": "to direct",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "einwenden",
+   "en": "to object",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "einwilligen",
+   "en": "to consent",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "einwirken",
+   "en": "to influence",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "einzahlen",
+   "en": "to pay in",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "einzeichnen",
+   "en": "to draw in",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "einzäunen",
+   "en": "to fence in",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "mitbekommen",
+   "en": "to notice",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "mitbestimmen",
+   "en": "to have a say",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "mitdenken",
+   "en": "to think along",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "mitfahren",
+   "en": "to ride along",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "mitfeiern",
+   "en": "to join the celebration",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "mitfühlen",
+   "en": "to sympathize",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "mitgehen",
+   "en": "to go along",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "mithelfen",
+   "en": "to help out",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "mitlaufen",
+   "en": "to run along",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "mitlesen",
+   "en": "to read along",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "mitreden",
+   "en": "to join the conversation",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "mitreißen",
+   "en": "to carry away",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "mitschreiben",
+   "en": "to take notes",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "mitsingen",
+   "en": "to sing along",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "mitwirken",
+   "en": "to participate",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "mitzählen",
+   "en": "to count along",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "mitziehen",
+   "en": "to follow suit",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "nachbestellen",
+   "en": "to reorder",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "nachbilden",
+   "en": "to replicate",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "nacheifern",
+   "en": "to emulate",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "nacherzählen",
+   "en": "to retell",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "nachfolgen",
+   "en": "to succeed",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "nachforschen",
+   "en": "to investigate",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "nachfüllen",
+   "en": "to refill",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "nachgehen",
+   "en": "to pursue",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "nachhelfen",
+   "en": "to help along",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "nachladen",
+   "en": "to reload",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "nachlaufen",
+   "en": "to run after",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "nachlesen",
+   "en": "to look up",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "nachmessen",
+   "en": "to remeasure",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "nachprüfen",
+   "en": "to double-check",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "nachrechnen",
+   "en": "to recalculate",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "nachrüsten",
+   "en": "to retrofit",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "nachsagen",
+   "en": "to say of",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "nachschauen",
+   "en": "to check",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "nachschicken",
+   "en": "to forward",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "nachsenden",
+   "en": "to forward",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "nachsitzen",
+   "en": "to stay in detention",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "nachspielen",
+   "en": "to replay",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "nachsprechen",
+   "en": "to repeat",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "nachstellen",
+   "en": "to reenact",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "nachtragen",
+   "en": "to hold against",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "nachvollziehen",
+   "en": "to comprehend",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "nachwachsen",
+   "en": "to grow back",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "nachzahlen",
+   "en": "to pay extra",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "nachziehen",
+   "en": "to follow",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "vorangehen",
+   "en": "to lead the way",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "vorankommen",
+   "en": "to make progress",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "vorausgehen",
+   "en": "to go ahead",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "vorbehalten",
+   "en": "to reserve",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "vorbestellen",
+   "en": "to pre-order",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "vorbeugen",
+   "en": "to prevent",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "vorbeilaufen",
+   "en": "to run past",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "vordringen",
+   "en": "to advance",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "vorenthalten",
+   "en": "to withhold",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "vorfahren",
+   "en": "to drive up",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "vorfinden",
+   "en": "to find",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "vorführen",
+   "en": "to demonstrate",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "vorgeben",
+   "en": "to pretend",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "vorhalten",
+   "en": "to reproach",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "vorheizen",
+   "en": "to preheat",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "vorkochen",
+   "en": "to precook",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "vorladen",
+   "en": "to summon",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "vormachen",
+   "en": "to show how",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "vormerken",
+   "en": "to note down",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "vornehmen",
+   "en": "to undertake",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "vorrechnen",
+   "en": "to calculate for",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "vorrücken",
+   "en": "to advance",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "vorsagen",
+   "en": "to prompt",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "vorschreiben",
+   "en": "to prescribe",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "vorschicken",
+   "en": "to send ahead",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "vorsorgen",
+   "en": "to make provisions",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "vorsprechen",
+   "en": "to audition",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "vorspringen",
+   "en": "to protrude",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "vorstehen",
+   "en": "to preside",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "vorstrecken",
+   "en": "to advance",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "vortäuschen",
+   "en": "to feign",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "vortreten",
+   "en": "to step forward",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "vorwerfen",
+   "en": "to accuse of",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "vorzeigen",
+   "en": "to show",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "vorzählen",
+   "en": "to count out",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "zubereiten",
+   "en": "to prepare",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "zubinden",
+   "en": "to tie up",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "zudecken",
+   "en": "to cover up",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "zudrehen",
+   "en": "to turn off",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "zuerkennen",
+   "en": "to award",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "zufallen",
+   "en": "to fall shut",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "zufügen",
+   "en": "to inflict",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "zuführen",
+   "en": "to supply",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "zugehen",
+   "en": "to approach",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "zugreifen",
+   "en": "to grab",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "zugucken",
+   "en": "to watch",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "zuhalten",
+   "en": "to hold shut",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "zukleben",
+   "en": "to seal",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "zulegen",
+   "en": "to add",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "zumuten",
+   "en": "to expect of",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "zunähen",
+   "en": "to sew up",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "zuordnen",
+   "en": "to assign",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "zupacken",
+   "en": "to seize",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "zurechnen",
+   "en": "to attribute",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "zurücktreten",
+   "en": "to resign",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "zurückziehen",
+   "en": "to withdraw",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "zurückweisen",
+   "en": "to reject",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "zurücklegen",
+   "en": "to cover",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "zurückzahlen",
+   "en": "to pay back",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "zurückschicken",
+   "en": "to send back",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "zurückschrecken",
+   "en": "to shrink back",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "zurückschauen",
+   "en": "to look back",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "zurückkehren",
+   "en": "to return",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "zurückfallen",
+   "en": "to fall behind",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "zurückführen",
+   "en": "to trace back",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "zurückfahren",
+   "en": "to drive back",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "zurückfordern",
+   "en": "to reclaim",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "zusammenfallen",
+   "en": "to collapse",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "zusammenfügen",
+   "en": "to join together",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "zusammenhalten",
+   "en": "to stick together",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "zusammenhängen",
+   "en": "to be connected",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "zusammenlegen",
+   "en": "to combine",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "zusammenleben",
+   "en": "to live together",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "zusammennehmen",
+   "en": "to pull oneself together",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "zusammenrechnen",
+   "en": "to add up",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "zusammenrücken",
+   "en": "to move closer",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "zusammenschließen",
+   "en": "to merge",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "zusammensetzen",
+   "en": "to assemble",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "zusammenstoßen",
+   "en": "to collide",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "zusammentreffen",
+   "en": "to coincide",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "zusammenzählen",
+   "en": "to add up",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "zusammenziehen",
+   "en": "to move in together",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "zuschauen",
+   "en": "to watch",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "zuschicken",
+   "en": "to send",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "zuschlagen",
+   "en": "to slam",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "zuschließen",
+   "en": "to lock",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "zuschneiden",
+   "en": "to cut to size",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "zuschreiben",
+   "en": "to attribute",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "zuschütten",
+   "en": "to fill in",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "zusenden",
+   "en": "to send",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "zusichern",
+   "en": "to assure",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "zuspitzen",
+   "en": "to intensify",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "zusprechen",
+   "en": "to award",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "zustecken",
+   "en": "to slip",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "zustellen",
+   "en": "to deliver",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "zustoßen",
+   "en": "to happen to",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "zutreffen",
+   "en": "to apply",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "zuwenden",
+   "en": "to turn to",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "zuziehen",
+   "en": "to pull shut",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "zuzwinkern",
+   "en": "to wink at",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "überarbeiten",
+   "en": "to revise",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "überbieten",
+   "en": "to outbid",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "überbringen",
+   "en": "to deliver",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "überdenken",
+   "en": "to reconsider",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "überfahren",
+   "en": "to run over",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "überfliegen",
+   "en": "to skim",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "überfordern",
+   "en": "to overtax",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "übergehen",
+   "en": "to skip",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "überhören",
+   "en": "to fail to hear",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "überlassen",
+   "en": "to leave to",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "überleben",
+   "en": "to survive",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "überlisten",
+   "en": "to outwit",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "übermitteln",
+   "en": "to transmit",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "überragen",
+   "en": "to tower over",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "überreichen",
+   "en": "to hand over",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "überrollen",
+   "en": "to overrun",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "überschätzen",
+   "en": "to overestimate",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "überschlagen",
+   "en": "to skip over",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "überschreiben",
+   "en": "to overwrite",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "überschütten",
+   "en": "to shower",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "überspringen",
+   "en": "to skip",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "überstehen",
+   "en": "to get through",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "übersteigen",
+   "en": "to exceed",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "übertragen",
+   "en": "to transfer",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "übertreffen",
+   "en": "to surpass",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "übertreiben",
+   "en": "to exaggerate",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "überwiegen",
+   "en": "to predominate",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "überziehen",
+   "en": "to overdraw",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "überkochen",
+   "en": "to boil over",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "überlaufen",
+   "en": "to overflow",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "unterbieten",
+   "en": "to undercut",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "untergehen",
+   "en": "to sink",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "untergraben",
+   "en": "to undermine",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "unterlassen",
+   "en": "to refrain from",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "unterliegen",
+   "en": "to be subject to",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "unterordnen",
+   "en": "to subordinate",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "unterschätzen",
+   "en": "to underestimate",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "unterschlagen",
+   "en": "to embezzle",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "unterstellen",
+   "en": "to insinuate",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "untertauchen",
+   "en": "to go underground",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "unterwandern",
+   "en": "to infiltrate",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "unterwerfen",
+   "en": "to subjugate",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "unterziehen",
+   "en": "to undergo",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "unterzeichnen",
+   "en": "to sign",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "umbauen",
+   "en": "to rebuild",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "umbenennen",
+   "en": "to rename",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "umblättern",
+   "en": "to turn the page",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "umbuchen",
+   "en": "to rebook",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "umfahren",
+   "en": "to drive around",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "umfallen",
+   "en": "to fall over",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "umfassen",
+   "en": "to comprise",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "umformen",
+   "en": "to reshape",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "umgeben",
+   "en": "to surround",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "umhängen",
+   "en": "to hang elsewhere",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "umkippen",
+   "en": "to tip over",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "umklammern",
+   "en": "to clasp",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "umkreisen",
+   "en": "to orbit",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "umlegen",
+   "en": "to move",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "umleiten",
+   "en": "to divert",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "umordnen",
+   "en": "to rearrange",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "umrühren",
+   "en": "to stir",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "umschauen",
+   "en": "to look around",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "umschreiben",
+   "en": "to paraphrase",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "umsiedeln",
+   "en": "to resettle",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "umspringen",
+   "en": "to change suddenly",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "umstellen",
+   "en": "to rearrange",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "umstimmen",
+   "en": "to change someone's mind",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "umstoßen",
+   "en": "to knock over",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "umstürzen",
+   "en": "to overturn",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "umwandeln",
+   "en": "to convert",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "umwerfen",
+   "en": "to knock over",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "umzingeln",
+   "en": "to encircle",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "durchbrechen",
+   "en": "to break through",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "durchbrennen",
+   "en": "to blow",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "durchdenken",
+   "en": "to think through",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "durchdringen",
+   "en": "to penetrate",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "durchfahren",
+   "en": "to drive through",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "durchfallen",
+   "en": "to fail",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "durchfließen",
+   "en": "to flow through",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "durchgehen",
+   "en": "to go through",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "durchgreifen",
+   "en": "to take firm action",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "durchhalten",
+   "en": "to persevere",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "durchkommen",
+   "en": "to get through",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "durchlaufen",
+   "en": "to pass through",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "durchleuchten",
+   "en": "to x-ray",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "durchmachen",
+   "en": "to go through",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "durchqueren",
+   "en": "to cross",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "durchrechnen",
+   "en": "to calculate",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "durchschauen",
+   "en": "to see through",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "durchschlagen",
+   "en": "to break through",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "durchschneiden",
+   "en": "to cut through",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "durchsehen",
+   "en": "to look through",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "durchziehen",
+   "en": "to carry through",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "bedecken",
+   "en": "to cover",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "bedürfen",
+   "en": "to require",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "befahren",
+   "en": "to drive on",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "befallen",
+   "en": "to affect",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "befestigen",
+   "en": "to fasten",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "befolgen",
+   "en": "to follow",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "befördern",
+   "en": "to promote",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "befriedigen",
+   "en": "to satisfy",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "begehren",
+   "en": "to desire",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "beglaubigen",
+   "en": "to certify",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "beglücken",
+   "en": "to make happy",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "begnügen",
+   "en": "to content oneself",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "begraben",
+   "en": "to bury",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "begünstigen",
+   "en": "to favor",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "beheben",
+   "en": "to remedy",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "beheizen",
+   "en": "to heat",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "behelfen",
+   "en": "to make do",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "beirren",
+   "en": "to confuse",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "beitreten",
+   "en": "to join",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "bejahen",
+   "en": "to affirm",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "bekehren",
+   "en": "to convert",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "bekennen",
+   "en": "to confess",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "bekleiden",
+   "en": "to clothe",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "beladen",
+   "en": "to load",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "belagern",
+   "en": "to besiege",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "belassen",
+   "en": "to leave",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "belaufen",
+   "en": "to amount to",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "beleben",
+   "en": "to revive",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "beleuchten",
+   "en": "to illuminate",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "belügen",
+   "en": "to lie to",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "bemalen",
+   "en": "to paint",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "bemängeln",
+   "en": "to criticize",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "bemessen",
+   "en": "to measure",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "benachteiligen",
+   "en": "to disadvantage",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "benehmen",
+   "en": "to behave",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "beneiden",
+   "en": "to envy",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "benoten",
+   "en": "to grade",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "berauben",
+   "en": "to rob",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "berechnen",
+   "en": "to calculate",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "berechtigen",
+   "en": "to entitle",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "bereisen",
+   "en": "to travel through",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "bereichern",
+   "en": "to enrich",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "berichtigen",
+   "en": "to correct",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "berücksichtigen",
+   "en": "to take into account",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "berufen",
+   "en": "to appoint",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "beruhen",
+   "en": "to rest on",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "besänftigen",
+   "en": "to soothe",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "beschenken",
+   "en": "to give presents to",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "bescheren",
+   "en": "to bestow",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "beschildern",
+   "en": "to sign",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "beschimpfen",
+   "en": "to abuse",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "beschlagen",
+   "en": "to fog up",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "beschleunigen",
+   "en": "to accelerate",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "beschmieren",
+   "en": "to smear",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "beschneiden",
+   "en": "to trim",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "beschriften",
+   "en": "to label",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "beschützen",
+   "en": "to protect",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "beschwichtigen",
+   "en": "to appease",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "beschwören",
+   "en": "to swear",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "besehen",
+   "en": "to look at",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "besiegen",
+   "en": "to defeat",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "besingen",
+   "en": "to sing about",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "besinnen",
+   "en": "to reflect",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "bespritzen",
+   "en": "to splash",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "bestaunen",
+   "en": "to marvel at",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "bestechen",
+   "en": "to bribe",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "bestücken",
+   "en": "to equip",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "bestürmen",
+   "en": "to besiege",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "betasten",
+   "en": "to feel",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "betätigen",
+   "en": "to operate",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "betäuben",
+   "en": "to anesthetize",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "beteuern",
+   "en": "to assure",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "betiteln",
+   "en": "to title",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "betören",
+   "en": "to bewitch",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "betrauen",
+   "en": "to entrust",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "beugen",
+   "en": "to bend",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "beurlauben",
+   "en": "to grant leave",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "bevölkern",
+   "en": "to populate",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "bevormunden",
+   "en": "to patronize",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "bevorzugen",
+   "en": "to prefer",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "bewachen",
+   "en": "to guard",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "bewaffnen",
+   "en": "to arm",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "bewerfen",
+   "en": "to pelt",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "bewirten",
+   "en": "to host",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "bezaubern",
+   "en": "to enchant",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "bezeugen",
+   "en": "to testify",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "bezwingen",
+   "en": "to conquer",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "entarten",
+   "en": "to degenerate",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "entbehren",
+   "en": "to do without",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "entfachen",
+   "en": "to kindle",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "entfalten",
+   "en": "to unfold",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "entfliehen",
+   "en": "to escape",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "entfremden",
+   "en": "to alienate",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "entgegnen",
+   "en": "to retort",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "entgegenkommen",
+   "en": "to accommodate",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "entgleisen",
+   "en": "to derail",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "enthüllen",
+   "en": "to reveal",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "entkräften",
+   "en": "to weaken",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "entladen",
+   "en": "to unload",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "entlarven",
+   "en": "to unmask",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "entlaufen",
+   "en": "to run away",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "entleeren",
+   "en": "to empty",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "entlohnen",
+   "en": "to pay",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "entmutigen",
+   "en": "to discourage",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "entreißen",
+   "en": "to snatch",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "entrichten",
+   "en": "to pay",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "entrümpeln",
+   "en": "to declutter",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "entschärfen",
+   "en": "to defuse",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "entschlafen",
+   "en": "to pass away",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "entschlüsseln",
+   "en": "to decode",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "entsorgen",
+   "en": "to dispose of",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "entspringen",
+   "en": "to originate",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "entstellen",
+   "en": "to distort",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "enttarnen",
+   "en": "to expose",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "entwaffnen",
+   "en": "to disarm",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "entweichen",
+   "en": "to escape",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "entwenden",
+   "en": "to steal",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "entwerten",
+   "en": "to cancel",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "entwirren",
+   "en": "to disentangle",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "entwöhnen",
+   "en": "to wean",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "entwürdigen",
+   "en": "to degrade",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "entwurzeln",
+   "en": "to uproot",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "entzünden",
+   "en": "to ignite",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "erahnen",
+   "en": "to sense",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "erbauen",
+   "en": "to erect",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "erbitten",
+   "en": "to request",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "erbrechen",
+   "en": "to vomit",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "erbringen",
+   "en": "to yield",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "erdenken",
+   "en": "to devise",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "ereifern",
+   "en": "to get worked up",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "erfreuen",
+   "en": "to delight",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "erfrieren",
+   "en": "to freeze to death",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "erfrischen",
+   "en": "to refresh",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "ergattern",
+   "en": "to snatch",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "ergründen",
+   "en": "to fathom",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "erhängen",
+   "en": "to hang",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "erhärten",
+   "en": "to harden",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "erheben",
+   "en": "to raise",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "erheitern",
+   "en": "to cheer up",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "erhellen",
+   "en": "to light up",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "erhitzen",
+   "en": "to heat",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "erklimmen",
+   "en": "to climb",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "erklingen",
+   "en": "to ring out",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "erkranken",
+   "en": "to fall ill",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "erkunden",
+   "en": "to explore",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "erlangen",
+   "en": "to attain",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "erlassen",
+   "en": "to issue",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "erläutern",
+   "en": "to elucidate",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "erlösen",
+   "en": "to redeem",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "ermahnen",
+   "en": "to admonish",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "ermäßigen",
+   "en": "to reduce",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "ermessen",
+   "en": "to gauge",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "ermüden",
+   "en": "to tire",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "ernüchtern",
+   "en": "to sober up",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "erörtern",
+   "en": "to discuss",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "erpressen",
+   "en": "to blackmail",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "errechnen",
+   "en": "to calculate",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "erretten",
+   "en": "to save",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "erröten",
+   "en": "to blush",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "ersehnen",
+   "en": "to long for",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "erschlagen",
+   "en": "to slay",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "erschleichen",
+   "en": "to obtain by stealth",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "erschüttern",
+   "en": "to shake",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "ersinnen",
+   "en": "to devise",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "erspähen",
+   "en": "to spot",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "ersteigern",
+   "en": "to buy at auction",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "erstreben",
+   "en": "to strive for",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "erstrecken",
+   "en": "to extend",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "ersuchen",
+   "en": "to request",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "ertasten",
+   "en": "to feel for",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "ertönen",
+   "en": "to sound",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "ertappen",
+   "en": "to catch",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "erübrigen",
+   "en": "to spare",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "erwärmen",
+   "en": "to warm",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "erweisen",
+   "en": "to prove",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "erwischen",
+   "en": "to catch",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "erzielen",
+   "en": "to achieve",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "erzürnen",
+   "en": "to anger",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "erzwingen",
+   "en": "to force",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "verabscheuen",
+   "en": "to detest",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "verallgemeinern",
+   "en": "to generalize",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "verankern",
+   "en": "to anchor",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "veranschaulichen",
+   "en": "to illustrate",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "verärgern",
+   "en": "to annoy",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "verausgaben",
+   "en": "to exhaust oneself",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "verbeugen",
+   "en": "to bow",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "verbiegen",
+   "en": "to bend",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "verbitten",
+   "en": "to refuse to tolerate",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "verblassen",
+   "en": "to fade",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "verbleiben",
+   "en": "to remain",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "verblühen",
+   "en": "to wither",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "verbluten",
+   "en": "to bleed to death",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "verbünden",
+   "en": "to ally",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "verbürgen",
+   "en": "to guarantee",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "verdammen",
+   "en": "to condemn",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "verdanken",
+   "en": "to owe",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "verdauen",
+   "en": "to digest",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "verdecken",
+   "en": "to conceal",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "verdeutlichen",
+   "en": "to clarify",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "verdrehen",
+   "en": "to twist",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "verdrücken",
+   "en": "to squash",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "verdunkeln",
+   "en": "to darken",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "verdunsten",
+   "en": "to evaporate",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "verehren",
+   "en": "to worship",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "vereidigen",
+   "en": "to swear in",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "vereisen",
+   "en": "to ice up",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "verengen",
+   "en": "to narrow",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "vererben",
+   "en": "to bequeath",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "verfahren",
+   "en": "to proceed",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "verfallen",
+   "en": "to decay",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "verfälschen",
+   "en": "to falsify",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "verfilmen",
+   "en": "to film",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "verflechten",
+   "en": "to interweave",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "verfügen",
+   "en": "to dispose",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "vergeben",
+   "en": "to give away",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "vergiften",
+   "en": "to poison",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "vergnügen",
+   "en": "to enjoy oneself",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "vergöttern",
+   "en": "to idolize",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "vergraben",
+   "en": "to bury",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "vergüten",
+   "en": "to compensate",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "verhallen",
+   "en": "to fade away",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "verhängen",
+   "en": "to impose",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "verharren",
+   "en": "to persist",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "verharmlosen",
+   "en": "to play down",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "verhehlen",
+   "en": "to conceal",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "verheimlichen",
+   "en": "to keep secret",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "verheizen",
+   "en": "to burn",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "verhelfen",
+   "en": "to help to get",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "verhexen",
+   "en": "to bewitch",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "verhören",
+   "en": "to interrogate",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "verhüllen",
+   "en": "to veil",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "verhungern",
+   "en": "to starve",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "verirren",
+   "en": "to get lost",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "verjagen",
+   "en": "to chase away",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "verjüngen",
+   "en": "to rejuvenate",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "verkabeln",
+   "en": "to wire",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "verkalken",
+   "en": "to calcify",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "verkennen",
+   "en": "to misjudge",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "verklagen",
+   "en": "to sue",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "verklären",
+   "en": "to transfigure",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "verkleinern",
+   "en": "to reduce",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "verkörpern",
+   "en": "to embody",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "verkraften",
+   "en": "to cope with",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "verkriechen",
+   "en": "to crawl away",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "verkünden",
+   "en": "to proclaim",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "verlagern",
+   "en": "to shift",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "verlangsamen",
+   "en": "to slow down",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "verleben",
+   "en": "to spend",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "verleiden",
+   "en": "to spoil",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "verleiten",
+   "en": "to lure",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "verlernen",
+   "en": "to unlearn",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "verleugnen",
+   "en": "to deny",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "verleumden",
+   "en": "to slander",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "verlöschen",
+   "en": "to go out",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "verlosen",
+   "en": "to raffle",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "vermachen",
+   "en": "to bequeath",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "vermarkten",
+   "en": "to market",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "vermehren",
+   "en": "to multiply",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "vermerken",
+   "en": "to note",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "vermessen",
+   "en": "to survey",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "vermindern",
+   "en": "to diminish",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "vernehmen",
+   "en": "to perceive",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "verneigen",
+   "en": "to bow",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "verneinen",
+   "en": "to negate",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "vernetzen",
+   "en": "to network",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "verordnen",
+   "en": "to prescribe",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "verpachten",
+   "en": "to lease",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "verpacken",
+   "en": "to pack",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "verpesten",
+   "en": "to pollute",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "verpfänden",
+   "en": "to pawn",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "verpflanzen",
+   "en": "to transplant",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "verpflegen",
+   "en": "to cater for",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "verprügeln",
+   "en": "to beat up",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "verputzen",
+   "en": "to plaster",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "verrechnen",
+   "en": "to miscalculate",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "verrichten",
+   "en": "to perform",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "verrosten",
+   "en": "to rust",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "verrücken",
+   "en": "to shift",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "verrutschen",
+   "en": "to slip",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "versagen",
+   "en": "to fail",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "versammeln",
+   "en": "to assemble",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "versauern",
+   "en": "to turn sour",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "versäumen",
+   "en": "to miss",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "verschaffen",
+   "en": "to procure",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "verschärfen",
+   "en": "to intensify",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "verscheuchen",
+   "en": "to scare away",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "verschenken",
+   "en": "to give away",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "verscherzen",
+   "en": "to forfeit",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "verschicken",
+   "en": "to send off",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "verschlechtern",
+   "en": "to worsen",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "verschleiern",
+   "en": "to veil",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "verschleppen",
+   "en": "to drag out",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "verschließen",
+   "en": "to lock",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "verschlimmern",
+   "en": "to aggravate",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "verschlingen",
+   "en": "to devour",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "verschlucken",
+   "en": "to swallow",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "verschmelzen",
+   "en": "to fuse",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "verschmutzen",
+   "en": "to pollute",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "verschonen",
+   "en": "to spare",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "verschreiben",
+   "en": "to prescribe",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "verschrotten",
+   "en": "to scrap",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "verschulden",
+   "en": "to be guilty of",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "verschütten",
+   "en": "to spill",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "verschweigen",
+   "en": "to conceal",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "verschwenden",
+   "en": "to waste",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "verschwören",
+   "en": "to conspire",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "versehen",
+   "en": "to provide",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "versenden",
+   "en": "to ship",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "versenken",
+   "en": "to sink",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "versetzen",
+   "en": "to transfer",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "verseuchen",
+   "en": "to contaminate",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "versiegeln",
+   "en": "to seal",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "versinken",
+   "en": "to sink",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "versöhnen",
+   "en": "to reconcile",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "versprühen",
+   "en": "to spray",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "verstaatlichen",
+   "en": "to nationalize",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "verstauchen",
+   "en": "to sprain",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "verstauen",
+   "en": "to stow",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "versteifen",
+   "en": "to stiffen",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "versteigern",
+   "en": "to auction",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "verstellen",
+   "en": "to adjust",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "versterben",
+   "en": "to pass away",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "verstopfen",
+   "en": "to clog",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "verstoßen",
+   "en": "to violate",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "verstummen",
+   "en": "to fall silent",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "versüßen",
+   "en": "to sweeten",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "vertagen",
+   "en": "to adjourn",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "vertauschen",
+   "en": "to swap",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "verteuern",
+   "en": "to make more expensive",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "vertiefen",
+   "en": "to deepen",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "vertilgen",
+   "en": "to devour",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "vertonen",
+   "en": "to set to music",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "vertreiben",
+   "en": "to drive away",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "vertrödeln",
+   "en": "to waste",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "vertuschen",
+   "en": "to cover up",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "verüben",
+   "en": "to commit",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "verunglücken",
+   "en": "to have an accident",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "verunreinigen",
+   "en": "to contaminate",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "verunsichern",
+   "en": "to unsettle",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "vervielfachen",
+   "en": "to multiply",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "vervollständigen",
+   "en": "to complete",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "verwarnen",
+   "en": "to warn",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "verweilen",
+   "en": "to linger",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "verweisen",
+   "en": "to refer",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "verwelken",
+   "en": "to wilt",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "verwerfen",
+   "en": "to reject",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "verwerten",
+   "en": "to utilize",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "verwickeln",
+   "en": "to entangle",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "verwildern",
+   "en": "to run wild",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "verwischen",
+   "en": "to smudge",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "verwittern",
+   "en": "to weather",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "verwunden",
+   "en": "to wound",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "verwünschen",
+   "en": "to curse",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "verzagen",
+   "en": "to despair",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "verzaubern",
+   "en": "to enchant",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "verzehren",
+   "en": "to consume",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "verzeichnen",
+   "en": "to record",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "verzerren",
+   "en": "to distort",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "verzetteln",
+   "en": "to dissipate",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "verzieren",
+   "en": "to decorate",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "verzinsen",
+   "en": "to pay interest on",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "verzollen",
+   "en": "to declare",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "verzweifeln",
+   "en": "to despair",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "verzweigen",
+   "en": "to branch",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "zerbrechen",
+   "en": "to shatter",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "zerdrücken",
+   "en": "to crush",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "zerfallen",
+   "en": "to disintegrate",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "zerfetzen",
+   "en": "to rip to shreds",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "zerfließen",
+   "en": "to melt away",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "zergehen",
+   "en": "to melt",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "zerkleinern",
+   "en": "to chop up",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "zerlegen",
+   "en": "to dismantle",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "zermürben",
+   "en": "to wear down",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "zerplatzen",
+   "en": "to burst",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "zerquetschen",
+   "en": "to squash",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "zerreißen",
+   "en": "to tear apart",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "zerren",
+   "en": "to drag",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "zerschlagen",
+   "en": "to smash",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "zerschneiden",
+   "en": "to cut up",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "zerschmettern",
+   "en": "to shatter",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "zerspringen",
+   "en": "to burst",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "zerstäuben",
+   "en": "to spray",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "zerstreuen",
+   "en": "to scatter",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "zerteilen",
+   "en": "to divide",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "zertreten",
+   "en": "to trample",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "zertrümmern",
+   "en": "to smash",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "zerwühlen",
+   "en": "to rummage through",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "zerkratzen",
+   "en": "to scratch up",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "zerknüllen",
+   "en": "to crumple",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "zersägen",
+   "en": "to saw up",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "missachten",
+   "en": "to disregard",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "missbrauchen",
+   "en": "to abuse",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "missfallen",
+   "en": "to displease",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "missglücken",
+   "en": "to fail",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "misshandeln",
+   "en": "to mistreat",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "missraten",
+   "en": "to turn out badly",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "missverstehen",
+   "en": "to misunderstand",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "misstrauen",
+   "en": "to distrust",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "missbilligen",
+   "en": "to disapprove",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "basteln",
+   "en": "to craft",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "bummeln",
+   "en": "to stroll",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "buddeln",
+   "en": "to dig",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "bügeln",
+   "en": "to iron",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "fackeln",
+   "en": "to hesitate",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "fiebern",
+   "en": "to have a fever",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "flattern",
+   "en": "to flutter",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "flimmern",
+   "en": "to flicker",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "flirten",
+   "en": "to flirt",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "frösteln",
+   "en": "to shiver",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "fuchteln",
+   "en": "to wave about",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "gackern",
+   "en": "to cluck",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "gurgeln",
+   "en": "to gargle",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "hageln",
+   "en": "to hail",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "hämmern",
+   "en": "to hammer",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "hecheln",
+   "en": "to pant",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "heucheln",
+   "en": "to feign",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "hudeln",
+   "en": "to rush",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "humpeln",
+   "en": "to limp",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "jodeln",
+   "en": "to yodel",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "kichern",
+   "en": "to giggle",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "knabbern",
+   "en": "to nibble",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "knuddeln",
+   "en": "to cuddle",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "krabbeln",
+   "en": "to crawl",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "kramen",
+   "en": "to rummage",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "kräuseln",
+   "en": "to ripple",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "kullern",
+   "en": "to roll",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "lispeln",
+   "en": "to lisp",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "löffeln",
+   "en": "to spoon",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "mogeln",
+   "en": "to cheat",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "murmeln",
+   "en": "to murmur",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "nörgeln",
+   "en": "to nag",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "nuscheln",
+   "en": "to mumble",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "plaudern",
+   "en": "to chat",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "plätschern",
+   "en": "to splash",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "plündern",
+   "en": "to plunder",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "prickeln",
+   "en": "to tingle",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "purzeln",
+   "en": "to tumble",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "rascheln",
+   "en": "to rustle",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "rattern",
+   "en": "to rattle",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "rempeln",
+   "en": "to jostle",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "rieseln",
+   "en": "to trickle",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "rödeln",
+   "en": "to slog",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "rumpeln",
+   "en": "to rumble",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "schlendern",
+   "en": "to saunter",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "schluchzen",
+   "en": "to sob",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "schmuggeln",
+   "en": "to smuggle",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "schnuppern",
+   "en": "to sniff",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "schummeln",
+   "en": "to cheat",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "schunkeln",
+   "en": "to sway arm in arm",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "seufzen",
+   "en": "to sigh",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "sprudeln",
+   "en": "to bubble",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "stammeln",
+   "en": "to stammer",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "strampeln",
+   "en": "to kick",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "stottern",
+   "en": "to stutter",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "trampeln",
+   "en": "to trample",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "tüfteln",
+   "en": "to tinker",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "wackeln",
+   "en": "to wobble",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "wedeln",
+   "en": "to wag",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "wimmern",
+   "en": "to whimper",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "wuseln",
+   "en": "to bustle",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "zappeln",
+   "en": "to wriggle",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "zwinkern",
+   "en": "to wink",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "zwitschern",
+   "en": "to chirp",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "googeln",
+   "en": "to google",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "mailen",
+   "en": "to email",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "posten",
+   "en": "to post",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "surfen",
+   "en": "to surf",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "twittern",
+   "en": "to tweet",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "streamen",
+   "en": "to stream",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "scannen",
+   "en": "to scan",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "ausdrucken",
+   "en": "to print out",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "einloggen",
+   "en": "to log in",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "ausloggen",
+   "en": "to log out",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "anklicken",
+   "en": "to click on",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "herunterfahren",
+   "en": "to shut down",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "hochfahren",
+   "en": "to boot up",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "neustarten",
+   "en": "to restart",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "formatieren",
+   "en": "to format",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "debuggen",
+   "en": "to debug",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "verschlüsseln",
+   "en": "to encrypt",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "sichern",
+   "en": "to back up",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "wiederherstellen",
+   "en": "to restore",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "aktualisieren",
+   "en": "to update",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "updaten",
+   "en": "to update",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "downloaden",
+   "en": "to download",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "liken",
+   "en": "to like",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "bloggen",
+   "en": "to blog",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "vorspulen",
+   "en": "to fast-forward",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "zurückspulen",
+   "en": "to rewind",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "scrollen",
+   "en": "to scroll",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "klicken",
+   "en": "to click",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "navigieren",
+   "en": "to navigate",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "orten",
+   "en": "to locate",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "tracken",
+   "en": "to track",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "abtasten",
+   "en": "to scan",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "anspannen",
+   "en": "to tense",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "blinzeln",
+   "en": "to blink",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "hüsteln",
+   "en": "to cough lightly",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "kratzen",
+   "en": "to scratch",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "schnäuzen",
+   "en": "to blow one's nose",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "spucken",
+   "en": "to spit",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "würgen",
+   "en": "to gag",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "genesen",
+   "en": "to recover",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "infizieren",
+   "en": "to infect",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "röntgen",
+   "en": "to x-ray",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "verarzten",
+   "en": "to treat",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "meditieren",
+   "en": "to meditate",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "eincremen",
+   "en": "to apply lotion",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "föhnen",
+   "en": "to blow-dry",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "bürsten",
+   "en": "to brush",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "färben",
+   "en": "to dye",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "parfümieren",
+   "en": "to perfume",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "dekorieren",
+   "en": "to decorate",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "einräumen",
+   "en": "to put away",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "lüften",
+   "en": "to ventilate",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "möblieren",
+   "en": "to furnish",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "schrauben",
+   "en": "to screw",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "staubsaugen",
+   "en": "to vacuum",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "tapezieren",
+   "en": "to wallpaper",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "umräumen",
+   "en": "to rearrange",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "verriegeln",
+   "en": "to bolt",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "schälen",
+   "en": "to peel",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "schnippeln",
+   "en": "to chop",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "raspeln",
+   "en": "to grate",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "würzen",
+   "en": "to season",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "pfeffern",
+   "en": "to pepper",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "abschmecken",
+   "en": "to season to taste",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "abgießen",
+   "en": "to drain",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "abtropfen",
+   "en": "to drip dry",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "einkochen",
+   "en": "to preserve",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "einlegen",
+   "en": "to pickle",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "einmachen",
+   "en": "to can",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "garen",
+   "en": "to cook",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "dünsten",
+   "en": "to steam",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "schmoren",
+   "en": "to braise",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "frittieren",
+   "en": "to deep-fry",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "toasten",
+   "en": "to toast",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "nachschenken",
+   "en": "to top up",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "zuprosten",
+   "en": "to toast",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "ankern",
+   "en": "to anchor",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "auffahren",
+   "en": "to drive up",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "ausparken",
+   "en": "to pull out",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "einparken",
+   "en": "to park",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "einbiegen",
+   "en": "to turn in",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "hupen",
+   "en": "to honk",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "kuppeln",
+   "en": "to clutch",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "lenken",
+   "en": "to steer",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "rangieren",
+   "en": "to shunt",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "anschieben",
+   "en": "to push-start",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "ausscheren",
+   "en": "to pull out",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "notlanden",
+   "en": "to make an emergency landing",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "einchecken",
+   "en": "to check in",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "zelten",
+   "en": "to camp",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "trampen",
+   "en": "to hitchhike",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "pendeln",
+   "en": "to commute",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "paddeln",
+   "en": "to paddle",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "schnorcheln",
+   "en": "to snorkel",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "beichten",
+   "en": "to confess",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "betteln",
+   "en": "to beg",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "brüllen",
+   "en": "to roar",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "dazwischenreden",
+   "en": "to interrupt",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "gestikulieren",
+   "en": "to gesticulate",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "grölen",
+   "en": "to bawl",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "hänseln",
+   "en": "to tease",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "knurren",
+   "en": "to growl",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "krächzen",
+   "en": "to croak",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "kreischen",
+   "en": "to shriek",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "labern",
+   "en": "to blather",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "lästern",
+   "en": "to gossip",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "maulen",
+   "en": "to sulk",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "murren",
+   "en": "to grumble",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "plappern",
+   "en": "to prattle",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "quasseln",
+   "en": "to jabber",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "quatschen",
+   "en": "to chatter",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "scherzen",
+   "en": "to joke",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "schmeicheln",
+   "en": "to flatter",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "schwatzen",
+   "en": "to chat",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "schwärmen",
+   "en": "to rave",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "spotten",
+   "en": "to mock",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "sticheln",
+   "en": "to needle",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "tratschen",
+   "en": "to gossip",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "tuscheln",
+   "en": "to whisper",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "verspotten",
+   "en": "to ridicule",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "wettern",
+   "en": "to rant",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "wispern",
+   "en": "to whisper",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "zanken",
+   "en": "to quarrel",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "zetern",
+   "en": "to wail",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "zurechtweisen",
+   "en": "to reprimand",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "anbaggern",
+   "en": "to chat up",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "vermählen",
+   "en": "to wed",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "grollen",
+   "en": "to rumble",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "hadern",
+   "en": "to quarrel",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "hegen",
+   "en": "to nurture",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "kränken",
+   "en": "to hurt",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "schmollen",
+   "en": "to pout",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "trauern",
+   "en": "to mourn",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "wüten",
+   "en": "to rage",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "zürnen",
+   "en": "to be angry",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "aushandeln",
+   "en": "to negotiate",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "fusionieren",
+   "en": "to merge",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "leasen",
+   "en": "to lease",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "pensionieren",
+   "en": "to retire",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "rationalisieren",
+   "en": "to streamline",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "rekrutieren",
+   "en": "to recruit",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "schlichten",
+   "en": "to mediate",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "schulen",
+   "en": "to train",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "streiken",
+   "en": "to strike",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "vollstrecken",
+   "en": "to enforce",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "wirtschaften",
+   "en": "to manage",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "anklagen",
+   "en": "to accuse",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "begnadigen",
+   "en": "to pardon",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "freilassen",
+   "en": "to release",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "inhaftieren",
+   "en": "to imprison",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "überführen",
+   "en": "to convict",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "kandidieren",
+   "en": "to run for office",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "abschieben",
+   "en": "to deport",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "diktieren",
+   "en": "to dictate",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "einschulen",
+   "en": "to enroll in school",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "schwänzen",
+   "en": "to skip class",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "sitzenbleiben",
+   "en": "to repeat a year",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "dividieren",
+   "en": "to divide",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "ableiten",
+   "en": "to derive",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "schlussfolgern",
+   "en": "to conclude",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "folgern",
+   "en": "to infer",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "referieren",
+   "en": "to present",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "zitieren",
+   "en": "to quote",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "paraphrasieren",
+   "en": "to paraphrase",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "gliedern",
+   "en": "to structure",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "kritzeln",
+   "en": "to scribble",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "abtippen",
+   "en": "to type up",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "bellen",
+   "en": "to bark",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "brummen",
+   "en": "to hum",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "fauchen",
+   "en": "to hiss",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "grunzen",
+   "en": "to grunt",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "heulen",
+   "en": "to howl",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "krähen",
+   "en": "to crow",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "kläffen",
+   "en": "to yap",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "miauen",
+   "en": "to meow",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "muhen",
+   "en": "to moo",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "piepen",
+   "en": "to chirp",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "quaken",
+   "en": "to quack",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "quieken",
+   "en": "to squeal",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "schnurren",
+   "en": "to purr",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "trillern",
+   "en": "to warble",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "wiehern",
+   "en": "to neigh",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "zirpen",
+   "en": "to chirp",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "blöken",
+   "en": "to bleat",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "brüten",
+   "en": "to incubate",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "grasen",
+   "en": "to graze",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "häuten",
+   "en": "to skin",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "nisten",
+   "en": "to nest",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "paaren",
+   "en": "to mate",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "säugen",
+   "en": "to nurse",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "schlüpfen",
+   "en": "to hatch",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "tränken",
+   "en": "to water",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "züchten",
+   "en": "to breed",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "ackern",
+   "en": "to plow",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "bewässern",
+   "en": "to irrigate",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "düngen",
+   "en": "to fertilize",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "jäten",
+   "en": "to weed",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "mähen",
+   "en": "to mow",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "pflügen",
+   "en": "to plow",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "säen",
+   "en": "to sow",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "sprühen",
+   "en": "to spray",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "stutzen",
+   "en": "to trim",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "umgraben",
+   "en": "to dig up",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "wuchern",
+   "en": "to proliferate",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "wurzeln",
+   "en": "to take root",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "knospen",
+   "en": "to bud",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "faulen",
+   "en": "to rot",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "gefrieren",
+   "en": "to freeze",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "nieseln",
+   "en": "to drizzle",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "prasseln",
+   "en": "to patter",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "blitzen",
+   "en": "to flash",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "flackern",
+   "en": "to flicker",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "lodern",
+   "en": "to blaze",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "knistern",
+   "en": "to crackle",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "qualmen",
+   "en": "to smoke",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "überschwemmen",
+   "en": "to flood",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "versickern",
+   "en": "to seep",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "tröpfeln",
+   "en": "to drizzle",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "platschen",
+   "en": "to splash",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "schwappen",
+   "en": "to slosh",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "kreisen",
+   "en": "to circle",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "rotieren",
+   "en": "to rotate",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "beben",
+   "en": "to quake",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "wanken",
+   "en": "to totter",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "taumeln",
+   "en": "to stagger",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "torkeln",
+   "en": "to reel",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "hasten",
+   "en": "to hurry",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "marschieren",
+   "en": "to march",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "sausen",
+   "en": "to rush",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "schlurfen",
+   "en": "to shuffle",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "sprinten",
+   "en": "to sprint",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "stampfen",
+   "en": "to stomp",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "stapfen",
+   "en": "to trudge",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "trippeln",
+   "en": "to patter",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "trotten",
+   "en": "to trot",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "watscheln",
+   "en": "to waddle",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "hinken",
+   "en": "to limp",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "hopsen",
+   "en": "to hop",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "kugeln",
+   "en": "to roll",
+   "type": "verbs",
+   "topic": "misc"
+  },
+  {
+   "de": "kentern",
+   "en": "to capsize",
+   "type": "verbs",
    "topic": "misc"
   }
  ]
