@@ -28,13 +28,14 @@ input,select{background:var(--card);border:1px solid var(--mut);border-radius:8p
 .lab{display:block;font-size:14px;color:var(--mut);margin-bottom:4px}
 .prop{display:flex;gap:8px;align-items:center;margin:6px 0;flex-wrap:wrap}.prop input[type=text]{width:220px}.prop input[type=checkbox]{width:auto}
 #mv{display:flex;gap:6px;margin:6px 0;flex-wrap:wrap}#mv button{text-align:center}#mv .on{background:var(--ac);color:#fff}
+.redo{background:rgba(201,59,59,.18);text-align:center;font-weight:600}
 </style></head><body><main>
 <section id="home">
 <h1>🇩🇪 Deutsch Quiz</h1>
 <div class="row">
  <label>Direction<select id="dir"><option value="de">German → English (clue German)</option><option value="en">English → German (clue English)</option><option value="mix">Mixed</option></select></label>
  <label>Minutes<input id="min" type="number" value="10" min="1" max="60"></label>
- <div><span class="lab">Quiz mode</span><div class="seg" id="mode"><button data-m="normal">NORMAL</button><button data-m="mastery">MASTERY</button></div></div>
+ <div><span class="lab">Quiz mode</span><div style="display:flex;gap:8px"><div class="seg" id="mode" style="flex:1"><button data-m="normal">NORMAL</button><button data-m="mastery">MASTERY</button></div><button id="redoB" class="redo">REDO</button></div></div>
 </div>
 <h2>By word type</h2><div class="grid" id="types"></div>
 <h2>By topic</h2><div class="grid" id="topics"></div>
@@ -65,7 +66,7 @@ input,select{background:var(--card);border:1px solid var(--mut);border-radius:8p
 </section>
 
 <section id="quiz" class="hide">
- <div id="bar"><span id="t"></span><input id="ans" placeholder="Type an answer…" autocomplete="off" autocapitalize="off" spellcheck="false"><span id="sc"></span><button id="end">Give up</button><button id="retry">🔄 Retry</button><button id="back">← Back</button></div>
+ <div id="bar"><span id="t"></span><input id="ans" placeholder="Type an answer…" autocomplete="off" autocapitalize="off" spellcheck="false"><span id="sc"></span><button id="end">Give up</button><button id="retry">🔄 Retry</button><button id="back">← Back</button><button id="ar" class="hide" title="Add to Redo">AR</button><button id="rs" class="hide">RESET</button><button id="rg" class="hide">☁️ Save to GitHub</button></div>
  <h1 id="qt"></h1><div class="grid" id="cells"></div>
 
 </section>
@@ -116,15 +117,16 @@ function render(){
   const T=Object.entries(TYPES).map(([k,v])=>`<option value="${k}">${v}</option>`).join('');
   const P=Object.entries(data.topics).map(([k,v])=>`<option value="${k}">${v}</option>`).join('');
   const A='<option value="">Auto-detect</option>';
-  $('lt').innerHTML=A+T;$('lp').innerHTML=A+P;$('pt').innerHTML=T;$('pp').innerHTML=P;$('tfs').innerHTML=P;
+  $('lt').innerHTML=A+T;$('lp').innerHTML=A+P;$('pt').innerHTML=T;$('pp').innerHTML=P;$('tfs').innerHTML=P;updRedo();
 }
 const shuffle=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]];}return a;};
 /* ---------- quiz ---------- */
-function start(title,ws){
+function start(title,ws,redo){
   const pool=MODE==='mastery'?ws.filter(w=>!MS.has(mkey(w))):ws;
   if(!pool.length)return msg(ws.length?'All words in this list are mastered 🎉 – switch to NORMAL to practice them anyway.':'No words here yet.');
   msg('');const d=$('dir').value;
-  cur={items:shuffle(pool).map(w=>({w,clue:d==='mix'?(Math.random()<.5?'de':'en'):d,done:false})),left:+$('min').value*60,found:0,title,ws};
+  cur={items:shuffle(pool).map(w=>({w,clue:d==='mix'?(Math.random()<.5?'de':'en'):d,done:false})),left:+$('min').value*60,found:0,title,ws,redo};
+  $('ar').classList.add('hide');$('ar').disabled=false;$('ar').textContent='AR';$('rs').classList.toggle('hide',!redo);$('rg').classList.toggle('hide',!redo);
   $('home').classList.add('hide');$('quiz').classList.remove('hide');
   $('qt').textContent=title; $('ans').value=''; $('ans').disabled=false; $('end').disabled=false;
   $('cells').innerHTML='';
@@ -142,7 +144,7 @@ $('ans').oninput=e=>{
   it.done=true;cur.found++;it.el.classList.add('ok');it.el.querySelector('b').textContent=it.clue==='de'?it.w.en:it.w.de;
   e.target.value='';tick();if(cur.found===cur.items.length)finish();
 };
-function finish(){clearInterval(timer);$('ans').disabled=true;$('end').disabled=true;
+function finish(){clearInterval(timer);$('ans').disabled=true;$('end').disabled=true;if(!cur.redo&&cur.items.some(i=>!i.done))$('ar').classList.remove('hide');
   cur.items.forEach(i=>{if(!i.done){i.el.classList.add('miss');i.el.querySelector('b').textContent=i.clue==='de'?i.w.en:i.w.de;}});}
 $('end').onclick=finish;
 $('back').onclick=()=>{clearInterval(timer);$('quiz').classList.add('hide');$('home').classList.remove('hide');render();};
@@ -294,7 +296,7 @@ async function pullWords(key){
 let MODE=LS.mode==='normal'?'normal':'mastery';
 function setMode(m){MODE=m;LS.mode=m;document.querySelectorAll('#mode button').forEach(b=>b.classList.toggle('on',b.dataset.m===m));}
 $('mode').onclick=e=>{if(e.target.dataset.m)setMode(e.target.dataset.m);};setMode(MODE);
-$('retry').onclick=()=>start(cur.title,cur.ws);
+$('retry').onclick=()=>start(cur.title,cur.ws,cur.redo);
 /* ---------- organize Miscellaneous ---------- */
 const CANDS=[['Food & Drink',['food','drink']],['Family',['family']],['Body & Health',['body','health']],['Animals',['animal']],['Weather & Nature',['weather','nature']],['Clothing',['clothing']],['Home',['house','furniture']],['Transport & Travel',['transport','travel']],['Work & Money',['work','money']],['Feelings',['emotion','feeling']],['Time',['time','calendar']],['Colors',['color']],['Technology',['technology','computer']],['Sports & Leisure',['sport','hobby']],['Music & Arts',['music','art']],['Law & Politics',['law','politics']],['School & Language',['school','language']],['Shopping',['shop','store']],['City & Places',['city','building']],['Science',['science','physics']]];
 const hset=async qs=>{const s=new Set();for(const q of qs)(await hint(q)).forEach(x=>s.add(x));return s;};
@@ -323,4 +325,24 @@ $('orgG').onclick=()=>{let n=0,t=0;
     const key='t_'+slug;if(!data.topics[key])addOp({op:'topic',key,title:name});t++;
     props[i].words.forEach(w=>{addOp({op:'move',de:w.de,en:w.en,topic:key});n++;});});
   $('org').classList.add('hide');persist(`${t} topics created, ${n} words moved.`);};
+/* ---------- REDO list (missed words) ---------- */
+const RD=new Set(JSON.parse(LS.redo||'[]')),saveRD=()=>LS.redo=JSON.stringify([...RD]);
+const updRedo=()=>{$('redoB').textContent='REDO'+(RD.size?` (${RD.size})`:'');};
+const flash=(b,t)=>{const o=b.dataset.o||(b.dataset.o=b.textContent);b.textContent=t;setTimeout(()=>b.textContent=o,2500);};
+$('ar').onclick=()=>{let n=0;
+  cur.items.forEach(i=>{if(!i.done){const k=mkey(i.w);if(!RD.has(k)){RD.add(k);n++;}}});
+  saveRD();updRedo();$('ar').disabled=true;flash($('ar'),`✓ ${n} added`);};
+$('redoB').onclick=()=>{const ws=data.words.filter(w=>RD.has(mkey(w)));
+  if(!ws.length)return msg('Your REDO list is empty. Use the AR button after a quiz to add missed words.');
+  start('REDO',ws,true);};
+$('rs').onclick=()=>{if(!confirm('Clear the entire REDO list?'))return;
+  RD.clear();saveRD();updRedo();clearInterval(timer);
+  $('quiz').classList.add('hide');$('home').classList.remove('hide');render();msg('REDO list cleared on this device. (The copy on GitHub stays until you save again.)');};
+$('rg').onclick=async()=>{const c=cfg();if(!(c.t&&c.o&&c.r))return flash($('rg'),'Add GitHub settings first');
+  const url=mUrl(c).replace('mastered.json','redo.json'),list=data.words.filter(w=>RD.has(mkey(w))).map(w=>({de:w.de,en:w.en}));
+  try{const g=await fetch(url+'?ref='+c.b,{headers:mH(c)}),sha=g.ok?(await g.json()).sha:undefined;
+    const r=await fetch(url,{method:'PUT',headers:mH(c),body:JSON.stringify({message:'Update redo list',branch:c.b,content:btoa(unescape(encodeURIComponent(JSON.stringify(list,null,1)))),...(sha?{sha}:{})})});
+    if(!r.ok)throw new Error((await r.json()).message);flash($('rg'),`✓ Saved ${list.length} words`);}
+  catch(e){flash($('rg'),'Save failed: '+e.message);}};
+updRedo();
 load();</script></body></html>
