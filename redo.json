@@ -1,34 +1,1790 @@
 [
  {
-  "de": "erleuchten",
-  "en": "to illuminate"
+  "de": "nun",
+  "en": "now"
  },
  {
-  "de": "streichen",
-  "en": "to paint"
+  "de": "später",
+  "en": "later"
  },
  {
-  "de": "vermischen",
-  "en": "to blend"
+  "de": "früher",
+  "en": "earlier"
  },
  {
-  "de": "die Sehenswürdigkeit",
-  "en": "sight"
+  "de": "damals",
+  "en": "back then"
  },
  {
-  "de": "die Dunkelheit",
-  "en": "darkness"
+  "de": "dann",
+  "en": "then"
  },
  {
-  "de": "das Gewürz",
-  "en": "spice"
+  "de": "danach",
+  "en": "afterwards"
  },
  {
-  "de": "der Fleck",
-  "en": "stain"
+  "de": "davor",
+  "en": "before that"
  },
  {
-  "de": "korrekt",
-  "en": "proper"
+  "de": "zuletzt",
+  "en": "last"
+ },
+ {
+  "de": "schließlich",
+  "en": "finally"
+ },
+ {
+  "de": "zunächst",
+  "en": "initially"
+ },
+ {
+  "de": "anschließend",
+  "en": "subsequently"
+ },
+ {
+  "de": "inzwischen",
+  "en": "meanwhile"
+ },
+ {
+  "de": "mittlerweile",
+  "en": "by now"
+ },
+ {
+  "de": "bisher",
+  "en": "so far"
+ },
+ {
+  "de": "bislang",
+  "en": "until now"
+ },
+ {
+  "de": "lange",
+  "en": "for a long time"
+ },
+ {
+  "de": "niemals",
+  "en": "never ever"
+ },
+ {
+  "de": "jemals",
+  "en": "ever"
+ },
+ {
+  "de": "einmal",
+  "en": "once"
+ },
+ {
+  "de": "manchmal",
+  "en": "sometimes"
+ },
+ {
+  "de": "meistens",
+  "en": "mostly"
+ },
+ {
+  "de": "normalerweise",
+  "en": "normally"
+ },
+ {
+  "de": "kaum",
+  "en": "hardly"
+ },
+ {
+  "de": "stets",
+  "en": "always"
+ },
+ {
+  "de": "jederzeit",
+  "en": "at any time"
+ },
+ {
+  "de": "morgens",
+  "en": "in the morning"
+ },
+ {
+  "de": "mittags",
+  "en": "at noon"
+ },
+ {
+  "de": "abends",
+  "en": "in the evening"
+ },
+ {
+  "de": "vormittags",
+  "en": "before noon"
+ },
+ {
+  "de": "nachmittags",
+  "en": "in the afternoon"
+ },
+ {
+  "de": "vorgestern",
+  "en": "the day before yesterday"
+ },
+ {
+  "de": "morgen",
+  "en": "tomorrow"
+ },
+ {
+  "de": "übermorgen",
+  "en": "the day after tomorrow"
+ },
+ {
+  "de": "heutzutage",
+  "en": "nowadays"
+ },
+ {
+  "de": "neulich",
+  "en": "recently"
+ },
+ {
+  "de": "vorhin",
+  "en": "a while ago"
+ },
+ {
+  "de": "eben",
+  "en": "just now"
+ },
+ {
+  "de": "soeben",
+  "en": "just"
+ },
+ {
+  "de": "derzeit",
+  "en": "currently"
+ },
+ {
+  "de": "zurzeit",
+  "en": "at present"
+ },
+ {
+  "de": "wieder",
+  "en": "again"
+ },
+ {
+  "de": "wiederum",
+  "en": "in turn"
+ },
+ {
+  "de": "erneut",
+  "en": "anew"
+ },
+ {
+  "de": "nochmals",
+  "en": "once more"
+ },
+ {
+  "de": "abermals",
+  "en": "once again"
+ },
+ {
+  "de": "bereits",
+  "en": "already"
+ },
+ {
+  "de": "längst",
+  "en": "long ago"
+ },
+ {
+  "de": "immerhin",
+  "en": "at least"
+ },
+ {
+  "de": "seitdem",
+  "en": "since then"
+ },
+ {
+  "de": "seither",
+  "en": "ever since"
+ },
+ {
+  "de": "vorher",
+  "en": "beforehand"
+ },
+ {
+  "de": "nachher",
+  "en": "afterwards"
+ },
+ {
+  "de": "vorerst",
+  "en": "for the time being"
+ },
+ {
+  "de": "einstweilen",
+  "en": "meanwhile"
+ },
+ {
+  "de": "nebenbei",
+  "en": "on the side"
+ },
+ {
+  "de": "zugleich",
+  "en": "at the same time"
+ },
+ {
+  "de": "zusammen",
+  "en": "together"
+ },
+ {
+  "de": "unterdessen",
+  "en": "in the meantime"
+ },
+ {
+  "de": "währenddessen",
+  "en": "while that"
+ },
+ {
+  "de": "irgendwann",
+  "en": "sometime"
+ },
+ {
+  "de": "tagsüber",
+  "en": "during the day"
+ },
+ {
+  "de": "wochenlang",
+  "en": "for weeks"
+ },
+ {
+  "de": "stundenlang",
+  "en": "for hours"
+ },
+ {
+  "de": "anfangs",
+  "en": "at first"
+ },
+ {
+  "de": "letztendlich",
+  "en": "in the end"
+ },
+ {
+  "de": "zukünftig",
+  "en": "in future"
+ },
+ {
+  "de": "seinerzeit",
+  "en": "at the time"
+ },
+ {
+  "de": "dort",
+  "en": "over there"
+ },
+ {
+  "de": "hierher",
+  "en": "to here"
+ },
+ {
+  "de": "dorthin",
+  "en": "to there"
+ },
+ {
+  "de": "dahin",
+  "en": "to that place"
+ },
+ {
+  "de": "her",
+  "en": "here"
+ },
+ {
+  "de": "oben",
+  "en": "above"
+ },
+ {
+  "de": "unten",
+  "en": "below"
+ },
+ {
+  "de": "vorn",
+  "en": "in front"
+ },
+ {
+  "de": "hinten",
+  "en": "behind"
+ },
+ {
+  "de": "links",
+  "en": "left"
+ },
+ {
+  "de": "rechts",
+  "en": "right"
+ },
+ {
+  "de": "geradeaus",
+  "en": "straight ahead"
+ },
+ {
+  "de": "drinnen",
+  "en": "inside"
+ },
+ {
+  "de": "draußen",
+  "en": "outside"
+ },
+ {
+  "de": "innen",
+  "en": "inside"
+ },
+ {
+  "de": "außen",
+  "en": "outside"
+ },
+ {
+  "de": "nirgends",
+  "en": "nowhere"
+ },
+ {
+  "de": "nirgendwo",
+  "en": "nowhere"
+ },
+ {
+  "de": "irgendwohin",
+  "en": "to somewhere"
+ },
+ {
+  "de": "anderswo",
+  "en": "elsewhere"
+ },
+ {
+  "de": "woanders",
+  "en": "somewhere else"
+ },
+ {
+  "de": "daheim",
+  "en": "at home"
+ },
+ {
+  "de": "zuhause",
+  "en": "at home"
+ },
+ {
+  "de": "heim",
+  "en": "home"
+ },
+ {
+  "de": "weg",
+  "en": "away"
+ },
+ {
+  "de": "fort",
+  "en": "gone"
+ },
+ {
+  "de": "weiter",
+  "en": "further"
+ },
+ {
+  "de": "zurück",
+  "en": "back"
+ },
+ {
+  "de": "vorwärts",
+  "en": "forward"
+ },
+ {
+  "de": "seitwärts",
+  "en": "sideways"
+ },
+ {
+  "de": "aufwärts",
+  "en": "upward"
+ },
+ {
+  "de": "abwärts",
+  "en": "downward"
+ },
+ {
+  "de": "nebenan",
+  "en": "next door"
+ },
+ {
+  "de": "daneben",
+  "en": "beside it"
+ },
+ {
+  "de": "dahinter",
+  "en": "behind it"
+ },
+ {
+  "de": "darunter",
+  "en": "beneath it"
+ },
+ {
+  "de": "dazwischen",
+  "en": "in between"
+ },
+ {
+  "de": "dagegen",
+  "en": "against it"
+ },
+ {
+  "de": "dafür",
+  "en": "for it"
+ },
+ {
+  "de": "dabei",
+  "en": "with it"
+ },
+ {
+  "de": "damit",
+  "en": "with that"
+ },
+ {
+  "de": "dadurch",
+  "en": "through that"
+ },
+ {
+  "de": "daran",
+  "en": "on it"
+ },
+ {
+  "de": "darin",
+  "en": "in it"
+ },
+ {
+  "de": "daraus",
+  "en": "out of it"
+ },
+ {
+  "de": "davon",
+  "en": "of it"
+ },
+ {
+  "de": "dazu",
+  "en": "to it"
+ },
+ {
+  "de": "hinauf",
+  "en": "up"
+ },
+ {
+  "de": "hinunter",
+  "en": "down"
+ },
+ {
+  "de": "hinein",
+  "en": "in"
+ },
+ {
+  "de": "hinaus",
+  "en": "out"
+ },
+ {
+  "de": "herauf",
+  "en": "up here"
+ },
+ {
+  "de": "herunter",
+  "en": "down here"
+ },
+ {
+  "de": "herein",
+  "en": "in here"
+ },
+ {
+  "de": "heraus",
+  "en": "out here"
+ },
+ {
+  "de": "hinüber",
+  "en": "over there"
+ },
+ {
+  "de": "herüber",
+  "en": "over here"
+ },
+ {
+  "de": "hindurch",
+  "en": "through"
+ },
+ {
+  "de": "entlang",
+  "en": "along"
+ },
+ {
+  "de": "mitten",
+  "en": "in the middle"
+ },
+ {
+  "de": "abseits",
+  "en": "aside"
+ },
+ {
+  "de": "ringsum",
+  "en": "all around"
+ },
+ {
+  "de": "umher",
+  "en": "around"
+ },
+ {
+  "de": "herum",
+  "en": "around"
+ },
+ {
+  "de": "voraus",
+  "en": "ahead"
+ },
+ {
+  "de": "anders",
+  "en": "differently"
+ },
+ {
+  "de": "ungern",
+  "en": "reluctantly"
+ },
+ {
+  "de": "ziemlich",
+  "en": "fairly"
+ },
+ {
+  "de": "vollkommen",
+  "en": "completely"
+ },
+ {
+  "de": "total",
+  "en": "totally"
+ },
+ {
+  "de": "extrem",
+  "en": "extremely"
+ },
+ {
+  "de": "äußerst",
+  "en": "extremely"
+ },
+ {
+  "de": "ungemein",
+  "en": "immensely"
+ },
+ {
+  "de": "enorm",
+  "en": "enormously"
+ },
+ {
+  "de": "recht",
+  "en": "quite"
+ },
+ {
+  "de": "beinahe",
+  "en": "nearly"
+ },
+ {
+  "de": "etwa",
+  "en": "approximately"
+ },
+ {
+  "de": "circa",
+  "en": "about"
+ },
+ {
+  "de": "eher",
+  "en": "rather"
+ },
+ {
+  "de": "lieber",
+  "en": "preferably"
+ },
+ {
+  "de": "mehr",
+  "en": "more"
+ },
+ {
+  "de": "weniger",
+  "en": "less"
+ },
+ {
+  "de": "mindestens",
+  "en": "at least"
+ },
+ {
+  "de": "höchstens",
+  "en": "at most"
+ },
+ {
+  "de": "zumindest",
+  "en": "at least"
+ },
+ {
+  "de": "insgesamt",
+  "en": "overall"
+ },
+ {
+  "de": "überhaupt",
+  "en": "at all"
+ },
+ {
+  "de": "eigentlich",
+  "en": "actually"
+ },
+ {
+  "de": "wahrhaftig",
+  "en": "truly"
+ },
+ {
+  "de": "sicherlich",
+  "en": "certainly"
+ },
+ {
+  "de": "bestimmt",
+  "en": "definitely"
+ },
+ {
+  "de": "gewiss",
+  "en": "certainly"
+ },
+ {
+  "de": "zweifellos",
+  "en": "undoubtedly"
+ },
+ {
+  "de": "selbstverständlich",
+  "en": "of course"
+ },
+ {
+  "de": "freilich",
+  "en": "admittedly"
+ },
+ {
+  "de": "allerdings",
+  "en": "however"
+ },
+ {
+  "de": "jedenfalls",
+  "en": "in any case"
+ },
+ {
+  "de": "sowieso",
+  "en": "anyway"
+ },
+ {
+  "de": "dennoch",
+  "en": "still"
+ },
+ {
+  "de": "doch",
+  "en": "however"
+ },
+ {
+  "de": "jedoch",
+  "en": "yet"
+ },
+ {
+  "de": "also",
+  "en": "therefore"
+ },
+ {
+  "de": "deshalb",
+  "en": "therefore"
+ },
+ {
+  "de": "deswegen",
+  "en": "for that reason"
+ },
+ {
+  "de": "darum",
+  "en": "that's why"
+ },
+ {
+  "de": "daher",
+  "en": "hence"
+ },
+ {
+  "de": "folglich",
+  "en": "consequently"
+ },
+ {
+  "de": "somit",
+  "en": "thus"
+ },
+ {
+  "de": "demnach",
+  "en": "accordingly"
+ },
+ {
+  "de": "nämlich",
+  "en": "namely"
+ },
+ {
+  "de": "außerdem",
+  "en": "besides"
+ },
+ {
+  "de": "zudem",
+  "en": "moreover"
+ },
+ {
+  "de": "ebenfalls",
+  "en": "likewise"
+ },
+ {
+  "de": "ebenso",
+  "en": "equally"
+ },
+ {
+  "de": "genauso",
+  "en": "just as"
+ },
+ {
+  "de": "sogar",
+  "en": "even"
+ },
+ {
+  "de": "selbst",
+  "en": "even"
+ },
+ {
+  "de": "ausgerechnet",
+  "en": "of all things"
+ },
+ {
+  "de": "ausschließlich",
+  "en": "exclusively"
+ },
+ {
+  "de": "lediglich",
+  "en": "merely"
+ },
+ {
+  "de": "bloß",
+  "en": "merely"
+ },
+ {
+  "de": "ja",
+  "en": "yes"
+ },
+ {
+  "de": "nein",
+  "en": "no"
+ },
+ {
+  "de": "wohl",
+  "en": "probably"
+ },
+ {
+  "de": "halt",
+  "en": "simply"
+ },
+ {
+  "de": "mal",
+  "en": "once"
+ },
+ {
+  "de": "hoffentlich",
+  "en": "hopefully"
+ },
+ {
+  "de": "glücklicherweise",
+  "en": "fortunately"
+ },
+ {
+  "de": "unglücklicherweise",
+  "en": "unfortunately"
+ },
+ {
+  "de": "angeblich",
+  "en": "allegedly"
+ },
+ {
+  "de": "anscheinend",
+  "en": "apparently"
+ },
+ {
+  "de": "scheinbar",
+  "en": "seemingly"
+ },
+ {
+  "de": "vermutlich",
+  "en": "presumably"
+ },
+ {
+  "de": "möglicherweise",
+  "en": "possibly"
+ },
+ {
+  "de": "eventuell",
+  "en": "possibly"
+ },
+ {
+  "de": "womöglich",
+  "en": "perhaps"
+ },
+ {
+  "de": "wahrlich",
+  "en": "truly"
+ },
+ {
+  "de": "miteinander",
+  "en": "with each other"
+ },
+ {
+  "de": "gegeneinander",
+  "en": "against each other"
+ },
+ {
+  "de": "hintereinander",
+  "en": "one behind another"
+ },
+ {
+  "de": "nebeneinander",
+  "en": "side by side"
+ },
+ {
+  "de": "übereinander",
+  "en": "on top of each other"
+ },
+ {
+  "de": "aufeinander",
+  "en": "on each other"
+ },
+ {
+  "de": "ineinander",
+  "en": "into each other"
+ },
+ {
+  "de": "durcheinander",
+  "en": "in a mess"
+ },
+ {
+  "de": "auseinander",
+  "en": "apart"
+ },
+ {
+  "de": "füreinander",
+  "en": "for each other"
+ },
+ {
+  "de": "voneinander",
+  "en": "from each other"
+ },
+ {
+  "de": "zueinander",
+  "en": "to each other"
+ },
+ {
+  "de": "paarweise",
+  "en": "in pairs"
+ },
+ {
+  "de": "schrittweise",
+  "en": "step by step"
+ },
+ {
+  "de": "stückweise",
+  "en": "piece by piece"
+ },
+ {
+  "de": "teilweise",
+  "en": "partly"
+ },
+ {
+  "de": "größtenteils",
+  "en": "for the most part"
+ },
+ {
+  "de": "zumeist",
+  "en": "mostly"
+ },
+ {
+  "de": "hauptsächlich",
+  "en": "mainly"
+ },
+ {
+  "de": "vorwiegend",
+  "en": "predominantly"
+ },
+ {
+  "de": "überwiegend",
+  "en": "predominantly"
+ },
+ {
+  "de": "mehrfach",
+  "en": "repeatedly"
+ },
+ {
+  "de": "mehrmals",
+  "en": "several times"
+ },
+ {
+  "de": "zweimal",
+  "en": "twice"
+ },
+ {
+  "de": "dreimal",
+  "en": "three times"
+ },
+ {
+  "de": "oftmals",
+  "en": "often"
+ },
+ {
+  "de": "öfters",
+  "en": "more often"
+ },
+ {
+  "de": "gelegentlich",
+  "en": "occasionally"
+ },
+ {
+  "de": "vereinzelt",
+  "en": "sporadically"
+ },
+ {
+  "de": "sporadisch",
+  "en": "sporadically"
+ },
+ {
+  "de": "andauernd",
+  "en": "constantly"
+ },
+ {
+  "de": "fortwährend",
+  "en": "continually"
+ },
+ {
+  "de": "pausenlos",
+  "en": "nonstop"
+ },
+ {
+  "de": "unaufhörlich",
+  "en": "incessantly"
+ },
+ {
+  "de": "wann",
+  "en": "when"
+ },
+ {
+  "de": "woher",
+  "en": "where from"
+ },
+ {
+  "de": "warum",
+  "en": "why"
+ },
+ {
+  "de": "weshalb",
+  "en": "why"
+ },
+ {
+  "de": "weswegen",
+  "en": "why"
+ },
+ {
+  "de": "wieso",
+  "en": "why"
+ },
+ {
+  "de": "wozu",
+  "en": "what for"
+ },
+ {
+  "de": "womit",
+  "en": "with what"
+ },
+ {
+  "de": "wovon",
+  "en": "of what"
+ },
+ {
+  "de": "wofür",
+  "en": "for what"
+ },
+ {
+  "de": "worauf",
+  "en": "on what"
+ },
+ {
+  "de": "woran",
+  "en": "on what"
+ },
+ {
+  "de": "worüber",
+  "en": "about what"
+ },
+ {
+  "de": "wobei",
+  "en": "at which"
+ },
+ {
+  "de": "wodurch",
+  "en": "through which"
+ },
+ {
+  "de": "indessen",
+  "en": "meanwhile"
+ },
+ {
+  "de": "hingegen",
+  "en": "on the other hand"
+ },
+ {
+  "de": "sonst",
+  "en": "otherwise"
+ },
+ {
+  "de": "andernfalls",
+  "en": "otherwise"
+ },
+ {
+  "de": "ansonsten",
+  "en": "apart from that"
+ },
+ {
+  "de": "übrigens",
+  "en": "by the way"
+ },
+ {
+  "de": "schlichtweg",
+  "en": "simply"
+ },
+ {
+  "de": "schlicht",
+  "en": "plainly"
+ },
+ {
+  "de": "sozusagen",
+  "en": "so to speak"
+ },
+ {
+  "de": "quasi",
+  "en": "virtually"
+ },
+ {
+  "de": "gewissermaßen",
+  "en": "in a way"
+ },
+ {
+  "de": "bekanntlich",
+  "en": "as is well known"
+ },
+ {
+  "de": "bekanntermaßen",
+  "en": "as is known"
+ },
+ {
+  "de": "ehemals",
+  "en": "formerly"
+ },
+ {
+  "de": "neuerdings",
+  "en": "recently"
+ },
+ {
+  "de": "unlängst",
+  "en": "not long ago"
+ },
+ {
+  "de": "sogleich",
+  "en": "at once"
+ },
+ {
+  "de": "alsbald",
+  "en": "shortly"
+ },
+ {
+  "de": "demnächst",
+  "en": "soon"
+ },
+ {
+  "de": "ehedem",
+  "en": "formerly"
+ },
+ {
+  "de": "dereinst",
+  "en": "one day"
+ },
+ {
+  "de": "einstmals",
+  "en": "once upon a time"
+ },
+ {
+  "de": "vordem",
+  "en": "previously"
+ },
+ {
+  "de": "nachträglich",
+  "en": "afterwards"
+ },
+ {
+  "de": "rückwirkend",
+  "en": "retroactively"
+ },
+ {
+  "de": "vorab",
+  "en": "in advance"
+ },
+ {
+  "de": "vorweg",
+  "en": "beforehand"
+ },
+ {
+  "de": "daraufhin",
+  "en": "thereupon"
+ },
+ {
+  "de": "hernach",
+  "en": "afterwards"
+ },
+ {
+  "de": "zuvor",
+  "en": "previously"
+ },
+ {
+  "de": "zuallererst",
+  "en": "first of all"
+ },
+ {
+  "de": "obendrein",
+  "en": "on top of that"
+ },
+ {
+  "de": "überdies",
+  "en": "moreover"
+ },
+ {
+  "de": "ferner",
+  "en": "furthermore"
+ },
+ {
+  "de": "gleichwohl",
+  "en": "nevertheless"
+ },
+ {
+  "de": "nichtsdestotrotz",
+  "en": "nonetheless"
+ },
+ {
+  "de": "indes",
+  "en": "meanwhile"
+ },
+ {
+  "de": "immerzu",
+  "en": "all the time"
+ },
+ {
+  "de": "fortan",
+  "en": "from now on"
+ },
+ {
+  "de": "weiterhin",
+  "en": "continuously"
+ },
+ {
+  "de": "wiederholt",
+  "en": "repeatedly"
+ },
+ {
+  "de": "abwechselnd",
+  "en": "alternately"
+ },
+ {
+  "de": "reihum",
+  "en": "in turn"
+ },
+ {
+  "de": "montags",
+  "en": "on Mondays"
+ },
+ {
+  "de": "dienstags",
+  "en": "on Tuesdays"
+ },
+ {
+  "de": "mittwochs",
+  "en": "on Wednesdays"
+ },
+ {
+  "de": "donnerstags",
+  "en": "on Thursdays"
+ },
+ {
+  "de": "freitags",
+  "en": "on Fridays"
+ },
+ {
+  "de": "sonntags",
+  "en": "on Sundays"
+ },
+ {
+  "de": "werktags",
+  "en": "on weekdays"
+ },
+ {
+  "de": "wochentags",
+  "en": "on weekdays"
+ },
+ {
+  "de": "feiertags",
+  "en": "on public holidays"
+ },
+ {
+  "de": "monatelang",
+  "en": "for months"
+ },
+ {
+  "de": "tagelang",
+  "en": "for days"
+ },
+ {
+  "de": "minutenlang",
+  "en": "for minutes"
+ },
+ {
+  "de": "tagtäglich",
+  "en": "every single day"
+ },
+ {
+  "de": "allmählich",
+  "en": "gradually"
+ },
+ {
+  "de": "mitternachts",
+  "en": "at midnight"
+ },
+ {
+  "de": "frühmorgens",
+  "en": "early in the morning"
+ },
+ {
+  "de": "spätabends",
+  "en": "late in the evening"
+ },
+ {
+  "de": "mitunter",
+  "en": "sometimes"
+ },
+ {
+  "de": "bisweilen",
+  "en": "at times"
+ },
+ {
+  "de": "zuweilen",
+  "en": "occasionally"
+ },
+ {
+  "de": "vorne",
+  "en": "at the front"
+ },
+ {
+  "de": "hinterher",
+  "en": "afterwards"
+ },
+ {
+  "de": "voran",
+  "en": "forward"
+ },
+ {
+  "de": "zuvorderst",
+  "en": "at the very front"
+ },
+ {
+  "de": "rundherum",
+  "en": "all around"
+ },
+ {
+  "de": "ringsherum",
+  "en": "all around"
+ },
+ {
+  "de": "bergauf",
+  "en": "uphill"
+ },
+ {
+  "de": "bergab",
+  "en": "downhill"
+ },
+ {
+  "de": "flussaufwärts",
+  "en": "upstream"
+ },
+ {
+  "de": "querfeldein",
+  "en": "cross-country"
+ },
+ {
+  "de": "beiseite",
+  "en": "aside"
+ },
+ {
+  "de": "unterwegs",
+  "en": "on the way"
+ },
+ {
+  "de": "auswärts",
+  "en": "away"
+ },
+ {
+  "de": "heimwärts",
+  "en": "homeward"
+ },
+ {
+  "de": "südwärts",
+  "en": "southward"
+ },
+ {
+  "de": "nordwärts",
+  "en": "northward"
+ },
+ {
+  "de": "westwärts",
+  "en": "westward"
+ },
+ {
+  "de": "himmelwärts",
+  "en": "skyward"
+ },
+ {
+  "de": "hierhin",
+  "en": "to this place"
+ },
+ {
+  "de": "dorther",
+  "en": "from there"
+ },
+ {
+  "de": "irgendwoher",
+  "en": "from somewhere"
+ },
+ {
+  "de": "nirgendwohin",
+  "en": "to nowhere"
+ },
+ {
+  "de": "sonstwo",
+  "en": "elsewhere"
+ },
+ {
+  "de": "drüben",
+  "en": "over there"
+ },
+ {
+  "de": "diesseits",
+  "en": "on this side"
+ },
+ {
+  "de": "jenseits",
+  "en": "on the other side"
+ },
+ {
+  "de": "beiderseits",
+  "en": "on both sides"
+ },
+ {
+  "de": "allerorts",
+  "en": "everywhere"
+ },
+ {
+  "de": "allseits",
+  "en": "on all sides"
+ },
+ {
+  "de": "kopfüber",
+  "en": "headfirst"
+ },
+ {
+  "de": "blindlings",
+  "en": "blindly"
+ },
+ {
+  "de": "rücklings",
+  "en": "backwards"
+ },
+ {
+  "de": "bäuchlings",
+  "en": "on one's stomach"
+ },
+ {
+  "de": "jählings",
+  "en": "abruptly"
+ },
+ {
+  "de": "keinesfalls",
+  "en": "in no case"
+ },
+ {
+  "de": "keineswegs",
+  "en": "by no means"
+ },
+ {
+  "de": "allenfalls",
+  "en": "at most"
+ },
+ {
+  "de": "gegebenenfalls",
+  "en": "if necessary"
+ },
+ {
+  "de": "notfalls",
+  "en": "if need be"
+ },
+ {
+  "de": "bestenfalls",
+  "en": "at best"
+ },
+ {
+  "de": "schlimmstenfalls",
+  "en": "at worst"
+ },
+ {
+  "de": "vergebens",
+  "en": "in vain"
+ },
+ {
+  "de": "umgehend",
+  "en": "promptly"
+ },
+ {
+  "de": "unverzüglich",
+  "en": "without delay"
+ },
+ {
+  "de": "vormals",
+  "en": "formerly"
+ },
+ {
+  "de": "derweil",
+  "en": "in the meantime"
+ },
+ {
+  "de": "kurzerhand",
+  "en": "without hesitation"
+ },
+ {
+  "de": "gewohnheitsmäßig",
+  "en": "habitually"
+ },
+ {
+  "de": "notgedrungen",
+  "en": "of necessity"
+ },
+ {
+  "de": "selbstredend",
+  "en": "needless to say"
+ },
+ {
+  "de": "fürwahr",
+  "en": "indeed"
+ },
+ {
+  "de": "gänzlich",
+  "en": "entirely"
+ },
+ {
+  "de": "restlos",
+  "en": "completely"
+ },
+ {
+  "de": "teils",
+  "en": "partly"
+ },
+ {
+  "de": "einigermaßen",
+  "en": "somewhat"
+ },
+ {
+  "de": "annähernd",
+  "en": "approximately"
+ },
+ {
+  "de": "nahezu",
+  "en": "almost"
+ },
+ {
+  "de": "geradezu",
+  "en": "downright"
+ },
+ {
+  "de": "höchst",
+  "en": "highly"
+ },
+ {
+  "de": "überaus",
+  "en": "exceedingly"
+ },
+ {
+  "de": "zutiefst",
+  "en": "deeply"
+ },
+ {
+  "de": "weitaus",
+  "en": "by far"
+ },
+ {
+  "de": "geradeso",
+  "en": "just so"
+ },
+ {
+  "de": "umso",
+  "en": "all the more"
+ },
+ {
+  "de": "desto",
+  "en": "the more"
+ },
+ {
+  "de": "dermaßen",
+  "en": "to such an extent"
+ },
+ {
+  "de": "derart",
+  "en": "in such a way"
+ },
+ {
+  "de": "folgendermaßen",
+  "en": "as follows"
+ },
+ {
+  "de": "gleichermaßen",
+  "en": "equally"
+ },
+ {
+  "de": "beispielsweise",
+  "en": "for example"
+ },
+ {
+  "de": "typischerweise",
+  "en": "typically"
+ },
+ {
+  "de": "üblicherweise",
+  "en": "usually"
+ },
+ {
+  "de": "interessanterweise",
+  "en": "interestingly"
+ },
+ {
+  "de": "merkwürdigerweise",
+  "en": "strangely enough"
+ },
+ {
+  "de": "bedauerlicherweise",
+  "en": "regrettably"
+ },
+ {
+  "de": "erfreulicherweise",
+  "en": "happily"
+ },
+ {
+  "de": "überraschenderweise",
+  "en": "surprisingly"
+ },
+ {
+  "de": "komischerweise",
+  "en": "funnily enough"
+ },
+ {
+  "de": "dummerweise",
+  "en": "stupidly"
+ },
+ {
+  "de": "fälschlicherweise",
+  "en": "mistakenly"
+ },
+ {
+  "de": "irrtümlicherweise",
+  "en": "erroneously"
+ },
+ {
+  "de": "zufälligerweise",
+  "en": "by chance"
+ },
+ {
+  "de": "vernünftigerweise",
+  "en": "sensibly"
+ },
+ {
+  "de": "logischerweise",
+  "en": "logically"
+ },
+ {
+  "de": "notwendigerweise",
+  "en": "necessarily"
+ },
+ {
+  "de": "vorsichtshalber",
+  "en": "as a precaution"
+ },
+ {
+  "de": "sicherheitshalber",
+  "en": "to be safe"
+ },
+ {
+  "de": "höflichkeitshalber",
+  "en": "out of politeness"
+ },
+ {
+  "de": "ausnahmsweise",
+  "en": "exceptionally"
+ },
+ {
+  "de": "stellenweise",
+  "en": "in places"
+ },
+ {
+  "de": "zeitweise",
+  "en": "at times"
+ },
+ {
+  "de": "probeweise",
+  "en": "on a trial basis"
+ },
+ {
+  "de": "versuchsweise",
+  "en": "experimentally"
+ },
+ {
+  "de": "tageweise",
+  "en": "day by day"
+ },
+ {
+  "de": "massenweise",
+  "en": "in masses"
+ },
+ {
+  "de": "haufenweise",
+  "en": "in heaps"
+ },
+ {
+  "de": "scharenweise",
+  "en": "in droves"
+ },
+ {
+  "de": "literweise",
+  "en": "by the liter"
+ },
+ {
+  "de": "kistenweise",
+  "en": "by the crate"
+ },
+ {
+  "de": "reihenweise",
+  "en": "in rows"
+ },
+ {
+  "de": "ansatzweise",
+  "en": "in part"
+ },
+ {
+  "de": "ausnahmslos",
+  "en": "without exception"
+ },
+ {
+  "de": "bedingungslos",
+  "en": "unconditionally"
+ },
+ {
+  "de": "grundlos",
+  "en": "without reason"
+ },
+ {
+  "de": "hemmungslos",
+  "en": "unrestrained"
+ },
+ {
+  "de": "gnadenlos",
+  "en": "mercilessly"
+ },
+ {
+  "de": "schonungslos",
+  "en": "ruthlessly"
+ },
+ {
+  "de": "hierbei",
+  "en": "in doing so"
+ },
+ {
+  "de": "hierdurch",
+  "en": "hereby"
+ },
+ {
+  "de": "hierfür",
+  "en": "for this"
+ },
+ {
+  "de": "hierzu",
+  "en": "to this"
+ },
+ {
+  "de": "hierauf",
+  "en": "hereupon"
+ },
+ {
+  "de": "hieraus",
+  "en": "from this"
+ },
+ {
+  "de": "hiervon",
+  "en": "of this"
+ },
+ {
+  "de": "dahingegen",
+  "en": "whereas"
+ },
+ {
+  "de": "infolgedessen",
+  "en": "as a result"
+ },
+ {
+  "de": "dementsprechend",
+  "en": "accordingly"
+ },
+ {
+  "de": "diesbezüglich",
+  "en": "in this regard"
+ },
+ {
+  "de": "diesmal",
+  "en": "this time"
+ },
+ {
+  "de": "erstmals",
+  "en": "for the first time"
+ },
+ {
+  "de": "zweitens",
+  "en": "secondly"
+ },
+ {
+  "de": "drittens",
+  "en": "thirdly"
+ },
+ {
+  "de": "erstens",
+  "en": "firstly"
+ },
+ {
+  "de": "letztens",
+  "en": "lastly"
+ },
+ {
+  "de": "schlussendlich",
+  "en": "ultimately"
+ },
+ {
+  "de": "jeweils",
+  "en": "each time"
+ },
+ {
+  "de": "jedesmal",
+  "en": "every time"
+ },
+ {
+  "de": "vielmals",
+  "en": "many times"
+ },
+ {
+  "de": "tausendmal",
+  "en": "a thousand times"
+ },
+ {
+  "de": "zigmal",
+  "en": "umpteen times"
+ },
+ {
+  "de": "mancherorts",
+  "en": "in some places"
  }
 ]
